@@ -2,6 +2,9 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>比特币反弹失败，连跌八周</title><link>https://daily.terryso.dev/2026-11-29-bitcoin-rally-fails-eighth-weekly-decline.html</link><guid>https://daily.terryso.dev/2026-11-29-bitcoin-rally-fails-eighth-weekly-decline.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
+[比特币](https://www.tradingview.com/news/cryptoprowl:cfaa8533e094b:0-weekly-wrap-bitcoin-struggles-as-latest-rally-fails/)本周收在 59,875 美元。11 月比特币 ETF 的资金流出已达 47.1 亿美元，创下月度纪录。
+</description></item>
 <item><title>Orchestrator 让 Carbon 规划、Hydrogen 执行</title><link>https://daily.terryso.dev/2026-11-28-orchestrator-carbon-plans-hydrogen-executes.html</link><guid>https://daily.terryso.dev/2026-11-28-orchestrator-carbon-plans-hydrogen-executes.html</guid><pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate><description>
 [Antigravity 的 Orchestrator](https://www.deeplearning.ai/the-batch/carbon-hydrogen-neon-oh-my) 让 Carbon 或 Neon 先读代码、只做规划，再把改代码和跑测试交给 Hydrogen。Google 称这套分工在 Terminal-Bench 上接近只用 Carbon 的成功率，同时快 19%。
 </description></item>
@@ -148,9 +151,6 @@ Cursor [查明](https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to
 </description></item>
 <item><title>Devin Bots 上线：从接任务到扛目标</title><link>https://daily.terryso.dev/2026-11-18-devin-bots.html</link><guid>https://daily.terryso.dev/2026-11-18-devin-bots.html</guid><pubDate>Wed, 18 Nov 2026 08:00:00 +0800</pubDate><description>
 [Devin Bots](https://devin.ai/blog/introducing-devin-bots)是一个带记忆的持久智能体，能并行带领多个 Devin 扛下整个目标。它自家的例子最能说明问题：一个 Android Bot 用 44 天从零做出了 Android 应用。
-</description></item>
-<item><title>GitHub 的 Agent Host Protocol 让智能体会话跨设备续接</title><link>https://daily.terryso.dev/2026-11-18-github-agent-host-protocol.html</link><guid>https://daily.terryso.dev/2026-11-18-github-agent-host-protocol.html</guid><pubDate>Wed, 18 Nov 2026 08:00:00 +0800</pubDate><description>
-GitHub 把 Copilot 的智能体会话从编辑器窗口里解放出来，[Agent Host Protocol](https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/)让会话由独立的进程持有，关掉窗口也不会中断。协议是开放标准，六种语言都有现成的库，可以接进自己的编辑器或工具里。
 </description></item>
 </channel>
 </rss>
