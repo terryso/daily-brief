@@ -2,6 +2,12 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>llama.cpp 正式发布 1.0</title><link>https://daily.terryso.dev/2026-11-29-llama-cpp-1-0-release.html</link><guid>https://daily.terryso.dev/2026-11-29-llama-cpp-1-0-release.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
+[内置服务器](https://charonhub.deeplearning.ai/llama-cpp-makes-it-official/)现在有了文本转语音功能。它自带的服务器接受 OpenAI 与 Anthropic 风格的请求，为云端模型写的应用可以直接换成本地模型。
+</description></item>
+<item><title>AutoClip：开源本地 AI 视频剪辑器</title><link>https://daily.terryso.dev/2026-11-29-autoclip-open-source-local-ai-video-clipper.html</link><guid>https://daily.terryso.dev/2026-11-29-autoclip-open-source-local-ai-video-clipper.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
+[AutoClip](https://ai-tldr.dev/tools/autoclip/) 把长视频切成可直接发的竖屏短片，素材不用上传云端。官方在苹果芯片 Mac 上的实测里，一段 1 小时 43 分的访谈 7.5 分钟就出了 10 条成片。
+</description></item>
 <item><title>比特币反弹失败，连跌八周</title><link>https://daily.terryso.dev/2026-11-29-bitcoin-rally-fails-eighth-weekly-decline.html</link><guid>https://daily.terryso.dev/2026-11-29-bitcoin-rally-fails-eighth-weekly-decline.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
 [比特币](https://www.tradingview.com/news/cryptoprowl:cfaa8533e094b:0-weekly-wrap-bitcoin-struggles-as-latest-rally-fails/)本周收在 59,875 美元。11 月比特币 ETF 的资金流出已达 47.1 亿美元，创下月度纪录。
 </description></item>
@@ -145,12 +151,6 @@ Google 11月18日推出了[Stitch Loop](https://blog.google/innovation-and-ai/mo
 </description></item>
 <item><title>Cursor 查明：被盗 Fireworks 密钥导致 Claude Code 扩展被投毒</title><link>https://daily.terryso.dev/2026-11-18-cursor-fireworks-key-poisoned-extension.html</link><guid>https://daily.terryso.dev/2026-11-18-cursor-fireworks-key-poisoned-extension.html</guid><pubDate>Wed, 18 Nov 2026 08:00:00 +0800</pubDate><description>
 Cursor [查明](https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html)，攻击者用 Fireworks 泄露的一枚密钥复制了只读存储桶里的数据。被植入后门的 Claude Code 扩展随后在市场上挂了约 11 小时，最多 5,000 名用户可能收到了它。
-</description></item>
-<item><title>Anthropic IPO 定价或超 80 美元</title><link>https://daily.terryso.dev/2026-11-18-anthropic-ipo-pricing-above-80.html</link><guid>https://daily.terryso.dev/2026-11-18-anthropic-ipo-pricing-above-80.html</guid><pubDate>Wed, 18 Nov 2026 08:00:00 +0800</pubDate><description>
-[Anthropic](https://www.ajupress.com/view/20261118093609259) 可能以 80 美元以上的价格为 IPO 定价，超出 70 至 78 美元的原定区间。顾问讨论的估值在 1.5 万亿至 1.6 万亿美元之间。
-</description></item>
-<item><title>Devin Bots 上线：从接任务到扛目标</title><link>https://daily.terryso.dev/2026-11-18-devin-bots.html</link><guid>https://daily.terryso.dev/2026-11-18-devin-bots.html</guid><pubDate>Wed, 18 Nov 2026 08:00:00 +0800</pubDate><description>
-[Devin Bots](https://devin.ai/blog/introducing-devin-bots)是一个带记忆的持久智能体，能并行带领多个 Devin 扛下整个目标。它自家的例子最能说明问题：一个 Android Bot 用 44 天从零做出了 Android 应用。
 </description></item>
 </channel>
 </rss>
