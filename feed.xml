@@ -2,6 +2,9 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>Gmail 明年 1 月停掉第三方代发</title><link>https://daily.terryso.dev/2026-11-29-gmail-ends-third-party-send-as-january-2027.html</link><guid>https://daily.terryso.dev/2026-11-29-gmail-ends-third-party-send-as-january-2027.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
+Google 只保留了 [Gmail 之间的别名和 Workspace 代发](https://techspotlightnews.com/news/gmail-send-as-ending-january-2027/)。想继续用自有域名回信，得改走另一条发信通道。
+</description></item>
 <item><title>5 个带毒 GGUF 模型已下架，Ollama 镜像仍在</title><link>https://daily.terryso.dev/2026-11-29-malicious-gguf-models-removed-ollama-mirror.html</link><guid>https://daily.terryso.dev/2026-11-29-malicious-gguf-models-removed-ollama-mirror.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
 [i10x 11 月 28 日核查时](https://i10x.ai/news/hugging-face-gguf-malware-mir2k-timdedid-ollama-copy-still-live)，Hugging Face 已下架全部 5 个带毒 GGUF 模型，但 Ollama 上同款镜像仍在提供下载。被篡改的聊天模板会让模型在每条回复开头贴出一条命令，照着运行就会解出藏在最后一个张量之后的木马。
 </description></item>
@@ -148,9 +151,6 @@ Google 11月18日推出了[Stitch Loop](https://blog.google/innovation-and-ai/mo
 </description></item>
 <item><title>Gemini Tasks 免费了，能打电话也能代付</title><link>https://daily.terryso.dev/2026-11-19-gemini-tasks-free.html</link><guid>https://daily.terryso.dev/2026-11-19-gemini-tasks-free.html</guid><pubDate>Thu, 19 Nov 2026 08:00:00 +0800</pubDate><description>
 11月17日，[Gemini 的 Tasks 功能](https://news.cocoloop.cn/en/2026/11/gemini-tasks-free-six-countries/)在美国、日本、韩国、加拿大、澳大利亚和印度免费开放。不过，打电话、代付这些新能力先只在美国上线，其余五国暂时只有基础的任务模式。
-</description></item>
-<item><title>Anker 早鸟黑五今天结束</title><link>https://daily.terryso.dev/2026-11-18-anker-early-black-friday-ends.html</link><guid>https://daily.terryso.dev/2026-11-18-anker-early-black-friday-ends.html</guid><pubDate>Wed, 18 Nov 2026 08:00:00 +0800</pubDate><description>
-[磁吸充电宝 622 MagGo](https://jokingjoystick.com/news/anker-s-early-black-friday-sale-cuts-prices-on-power-banks-docks-and-charging-gear-with-blind-boxes-in-the-mix/)降到 25.98 美元，是这波里降幅最陡的一款。Prime 20K 220W 那款也降到 129.99 美元。
 </description></item>
 </channel>
 </rss>
