@@ -2,6 +2,12 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>5 个带毒 GGUF 模型已下架，Ollama 镜像仍在</title><link>https://daily.terryso.dev/2026-11-29-malicious-gguf-models-removed-ollama-mirror.html</link><guid>https://daily.terryso.dev/2026-11-29-malicious-gguf-models-removed-ollama-mirror.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
+[i10x 11 月 28 日核查时](https://i10x.ai/news/hugging-face-gguf-malware-mir2k-timdedid-ollama-copy-still-live)，Hugging Face 已下架全部 5 个带毒 GGUF 模型，但 Ollama 上同款镜像仍在提供下载。被篡改的聊天模板会让模型在每条回复开头贴出一条命令，照着运行就会解出藏在最后一个张量之后的木马。
+</description></item>
+<item><title>USDC 旧版跨链桥 CCTP V1 12 月 1 日停用</title><link>https://daily.terryso.dev/2026-11-29-usdc-cctp-v1-shutdown-dec-1.html</link><guid>https://daily.terryso.dev/2026-11-29-usdc-cctp-v1-shutdown-dec-1.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
+[Circle 的文档](https://developers.circle.com/cctp/migration-from-v1-to-v2)写明，V1 的额度从 10 月 31 日起逐步收紧，直到再也发不起新的跨链转账。停用期间资金不会丢，待处理的赎回仍可完成。
+</description></item>
 <item><title>Audible 悄悄撤掉已购有声书下载</title><link>https://daily.terryso.dev/2026-11-29-audible-removes-audiobook-downloads.html</link><guid>https://daily.terryso.dev/2026-11-29-audible-removes-audiobook-downloads.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
 Audible 的帮助文档在 4 月 7 日到 7 月 24 日之间[悄悄删掉了下载步骤](https://dev.to/frankchu/108-days-no-announcement-audible-killed-downloads-2l5o)，全程没有任何公告。它首页仍说用积分买的书永远归你，条款里写的却是一份可撤销的非独占许可。
 </description></item>
@@ -145,12 +151,6 @@ Google 11月18日推出了[Stitch Loop](https://blog.google/innovation-and-ai/mo
 </description></item>
 <item><title>Anker 早鸟黑五今天结束</title><link>https://daily.terryso.dev/2026-11-18-anker-early-black-friday-ends.html</link><guid>https://daily.terryso.dev/2026-11-18-anker-early-black-friday-ends.html</guid><pubDate>Wed, 18 Nov 2026 08:00:00 +0800</pubDate><description>
 [磁吸充电宝 622 MagGo](https://jokingjoystick.com/news/anker-s-early-black-friday-sale-cuts-prices-on-power-banks-docks-and-charging-gear-with-blind-boxes-in-the-mix/)降到 25.98 美元，是这波里降幅最陡的一款。Prime 20K 220W 那款也降到 129.99 美元。
-</description></item>
-<item><title>Pixazo 一个 API 打包了 MiniMax H3 全家</title><link>https://daily.terryso.dev/2026-11-18-pixazo-minimax-h3-api.html</link><guid>https://daily.terryso.dev/2026-11-18-pixazo-minimax-h3-api.html</guid><pubDate>Wed, 18 Nov 2026 08:00:00 +0800</pubDate><description>
-[Pixazo](https://www.abnewswire.com/pressreleases/pixazo-expands-ai-video-api-catalog-with-minimax-h3derived-models-spanning-cinematic-avatar-and-character-production_848464.html) 上的 H3 衍生模型按用途分了工，从电影感短片到会说话的数字人各有一款。按秒计费，没有预付套餐，新账号还有免费试用额度。
-</description></item>
-<item><title>比特币 ETF 单日流出 2.4 亿美元，CryptoQuant 改判熊市阶段</title><link>https://daily.terryso.dev/2026-11-18-bitcoin-etf-outflow-240m-bearish.html</link><guid>https://daily.terryso.dev/2026-11-18-bitcoin-etf-outflow-240m-bearish.html</guid><pubDate>Wed, 18 Nov 2026 08:00:00 +0800</pubDate><description>
-[美国现货比特币 ETF](https://bitcoinworld.co.in/bitcoin-etf-outflows-240m-cryptoquant-bearish-phase/)周二的流出里，贝莱德的 IBIT 一家就占了约 2.1 亿美元。CryptoQuant 同日把市场重新定为熊市阶段，称需求增长正以 7 月 1 日以来最快速度收缩。
 </description></item>
 </channel>
 </rss>
