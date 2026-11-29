@@ -2,6 +2,9 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>Ramp 开放 Inspect 早期访问，74% 合并 PR 由它完成</title><link>https://daily.terryso.dev/2026-11-29-ramp-inspect-early-access-ai-code-review.html</link><guid>https://daily.terryso.dev/2026-11-29-ramp-inspect-early-access-ai-code-review.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
+[Ramp 的 Inspect](https://smallbiztrends.com/ramp-opens-early-access-to-ai-coding-agent-used-in-74-of-its-merged-pull-requests/)可从 Slack、GitHub、Linear 或网页接任务，像派活给同事一样。它在公司自己的开发环境里跑出待审的 PR，决定权仍在审阅的人手里。
+</description></item>
 <item><title>Gmail 明年 1 月停掉第三方代发</title><link>https://daily.terryso.dev/2026-11-29-gmail-ends-third-party-send-as-january-2027.html</link><guid>https://daily.terryso.dev/2026-11-29-gmail-ends-third-party-send-as-january-2027.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
 Google 只保留了 [Gmail 之间的别名和 Workspace 代发](https://techspotlightnews.com/news/gmail-send-as-ending-january-2027/)。想继续用自有域名回信，得改走另一条发信通道。
 </description></item>
@@ -148,9 +151,6 @@ Google 11月18日推出了[Stitch Loop](https://blog.google/innovation-and-ai/mo
 </description></item>
 <item><title>Genie 4 现在可用</title><link>https://daily.terryso.dev/2026-11-19-genie-4-now-available.html</link><guid>https://daily.terryso.dev/2026-11-19-genie-4-now-available.html</guid><pubDate>Thu, 19 Nov 2026 08:00:00 +0800</pubDate><description>
 [Genie 4](https://deepmind.google/blog/genie-4-is-now-available/)把探索变成了改写，玩的时候打字就能换掉眼前的世界。它还首次配上随场景实时变化的原生音频。
-</description></item>
-<item><title>Gemini Tasks 免费了，能打电话也能代付</title><link>https://daily.terryso.dev/2026-11-19-gemini-tasks-free.html</link><guid>https://daily.terryso.dev/2026-11-19-gemini-tasks-free.html</guid><pubDate>Thu, 19 Nov 2026 08:00:00 +0800</pubDate><description>
-11月17日，[Gemini 的 Tasks 功能](https://news.cocoloop.cn/en/2026/11/gemini-tasks-free-six-countries/)在美国、日本、韩国、加拿大、澳大利亚和印度免费开放。不过，打电话、代付这些新能力先只在美国上线，其余五国暂时只有基础的任务模式。
 </description></item>
 </channel>
 </rss>
