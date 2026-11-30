@@ -2,6 +2,12 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>英伟达暂停向东南亚发运服务器</title><link>https://daily.terryso.dev/2026-11-30-nvidia-pauses-southeast-asia-shipments.html</link><guid>https://daily.terryso.dev/2026-11-30-nvidia-pauses-southeast-asia-shipments.html</guid><pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate><description>
+[英伟达](https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0)已要求戴尔、超微等制造伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚发运 AI 服务器，期限未定。靠远程租用，马来西亚等地的数据中心曾供应中国约 24% 的 AI 算力。
+</description></item>
+<item><title>近 20 亿条登录记录外泄，连双重验证也未必挡得住</title><link>https://daily.terryso.dev/2026-11-30-two-billion-login-records-leak.html</link><guid>https://daily.terryso.dev/2026-11-30-two-billion-login-records-leak.html</guid><pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate><description>
+这批记录是[盗号木马](https://wccftech.com/massive-password-leak-exposes-nearly-2-billion-login-records-including-amazon-google-netflix-and-paypal-credentials-even-2fa-may-not-be-enough/amp/)从受害设备上偷走后汇总成的。已经登录的会话也得一并撤销。
+</description></item>
 <item><title>OpenAI 与思科开源 Shirudo，不重启挡住 Linux 漏洞</title><link>https://daily.terryso.dev/2026-11-30-openai-cisco-shirudo.html</link><guid>https://daily.terryso.dev/2026-11-30-openai-cisco-shirudo.html</guid><pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate><description>
 [OpenAI 与思科 11 月 23 日开源了 Shirudo](https://lifehacker.dev/wire/openai-cisco-shirudo/)，让 AI 智能体把漏洞缓解写成可部署的防护代码。 但它仍是预发布版本，生产部署要打过补丁的 bpf-next 内核加 TPM 2.0。
 </description></item>
@@ -145,12 +151,6 @@ Anthropic 数学家 Levent Alpöge 周五[称与 Claude 发现了黎曼猜想的
 </description></item>
 <item><title>CantoTalk 免费粤语 AI 热线开通</title><link>https://daily.terryso.dev/2026-11-19-cantotalk.html</link><guid>https://daily.terryso.dev/2026-11-19-cantotalk.html</guid><pubDate>Thu, 19 Nov 2026 08:00:00 +0800</pubDate><description>
 [CantoTalk](https://www.prnewswire.com/apac/news-releases/infotalk-launches-cantotalk-a-free-hotline-that-lets-hong-kong-talk-to-ai-in-cantonese-302943556.html) 听得懂粤语里夹英文的日常说法。11 月 18 日上线的这项服务，香港号码拨打 2668-7000 就能用日常粤语跟它对话。
-</description></item>
-<item><title>Suno 推出 Visuals，把 AI 歌曲变成音乐视频</title><link>https://daily.terryso.dev/2026-11-19-suno-visuals.html</link><guid>https://daily.terryso.dev/2026-11-19-suno-visuals.html</guid><pubDate>Thu, 19 Nov 2026 08:00:00 +0800</pubDate><description>
-[Visuals](https://www.digitalmusicnews.com/2026/11/17/suno-visuals-launch/)把库里的歌变成最长 15 秒的歌词视频和短片。它的画面跟着歌曲结构、歌词和节拍走。
-</description></item>
-<item><title>Gemini 4 Neon 向 AI Pro 上线：Carbon 的水平，Flash 的速度</title><link>https://daily.terryso.dev/2026-11-19-gemini-4-neon.html</link><guid>https://daily.terryso.dev/2026-11-19-gemini-4-neon.html</guid><pubDate>Thu, 19 Nov 2026 08:00:00 +0800</pubDate><description>
-Google 于 11 月 18 日推出了 [Gemini 4 Neon](https://9to5google.com/2026/11/18/gemini-4-neon-announcement/)，AI Pro 与 Ultra 用户已能在 Gemini 应用里用上它。Gemini 里的 Tasks 现在也能跑在 Neon 上，多步骤任务比用大模型更快完成。
 </description></item>
 </channel>
 </rss>
