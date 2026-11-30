@@ -2,6 +2,9 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>1 欧元邮箱卖不出去</title><link>https://daily.terryso.dev/2026-11-30-one-euro-email-inbox.html</link><guid>https://daily.terryso.dev/2026-11-30-one-euro-email-inbox.html</guid><pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate><description>
+[Magic Pages 的 €1 邮箱](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)已经跑通了，能收能发。可 NIS2 把邮箱算作公共电子通信服务，卖出一个就要在他有客户的 25 个国家各注册一次。
+</description></item>
 <item><title>英伟达暂停向东南亚发运服务器</title><link>https://daily.terryso.dev/2026-11-30-nvidia-pauses-southeast-asia-shipments.html</link><guid>https://daily.terryso.dev/2026-11-30-nvidia-pauses-southeast-asia-shipments.html</guid><pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate><description>
 [英伟达](https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0)已要求戴尔、超微等制造伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚发运 AI 服务器，期限未定。靠远程租用，马来西亚等地的数据中心曾供应中国约 24% 的 AI 算力。
 </description></item>
@@ -148,9 +151,6 @@ Anthropic 数学家 Levent Alpöge 周五[称与 Claude 发现了黎曼猜想的
 </description></item>
 <item><title>WorkBuddy 日活破千万，豆包办公同晚跟进</title><link>https://daily.terryso.dev/2026-11-19-workbuddy-dau-10m.html</link><guid>https://daily.terryso.dev/2026-11-19-workbuddy-dau-10m.html</guid><pubDate>Thu, 19 Nov 2026 08:00:00 +0800</pubDate><description>
 腾讯在 11 月 18 日晚间披露，[WorkBuddy 的日活已超 1000 万](https://www.caixinglobal.com/2026-11-19/tencent-bytedance-report-millions-of-daily-users-for-ai-office-tools-102506407.html)。另一边，豆包办公的日活也已超过 800 万。
-</description></item>
-<item><title>CantoTalk 免费粤语 AI 热线开通</title><link>https://daily.terryso.dev/2026-11-19-cantotalk.html</link><guid>https://daily.terryso.dev/2026-11-19-cantotalk.html</guid><pubDate>Thu, 19 Nov 2026 08:00:00 +0800</pubDate><description>
-[CantoTalk](https://www.prnewswire.com/apac/news-releases/infotalk-launches-cantotalk-a-free-hotline-that-lets-hong-kong-talk-to-ai-in-cantonese-302943556.html) 听得懂粤语里夹英文的日常说法。11 月 18 日上线的这项服务，香港号码拨打 2668-7000 就能用日常粤语跟它对话。
 </description></item>
 </channel>
 </rss>
