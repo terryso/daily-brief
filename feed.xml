@@ -2,6 +2,9 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>Shopify 商家黑五网一卖出 181 亿美元</title><link>https://daily.terryso.dev/2026-12-02-shopify-bfcm-18-1b.html</link><guid>https://daily.terryso.dev/2026-12-02-shopify-bfcm-18-1b.html</guid><pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate><description>
+[Shopify](https://www.shopify.com/news/bfcm-data-2026) 称黑五网一吸引了 9400 多万买家。Shop Pay 占了 46% 的订单。
+</description></item>
 <item><title>英伟达发布 Nemotron 4，宣称 token 吞吐快 5 倍</title><link>https://daily.terryso.dev/2026-12-01-nvidia-nemotron-4.html</link><guid>https://daily.terryso.dev/2026-12-01-nvidia-nemotron-4.html</guid><pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate><description>
 [英伟达](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries)今天在 GTC 华盛顿大会上发布了 Nemotron 4 开放模型家族，首款 Nemotron 4 Super 预计 2027 年初上线。它为长时间运行的编程与企业知识工作智能体而生，宣称 token 吞吐最高快 5 倍。
 </description></item>
@@ -148,9 +151,6 @@ Anthropic 数学家 Levent Alpöge 周五[称与 Claude 发现了黎曼猜想的
 </description></item>
 <item><title>Gemini 开始在 Mac 上替你操作应用</title><link>https://daily.terryso.dev/2026-11-20-gemini-mac-app-control.html</link><guid>https://daily.terryso.dev/2026-11-20-gemini-mac-app-control.html</guid><pubDate>Fri, 20 Nov 2026 08:00:00 +0800</pubDate><description>
 [Gemini Mac 版](https://www.macobserver.com/news/google-gemini-can-now-control-your-mac-apps-and-complete-tasks-in-the-background/)现在能在隔离的后台窗口里点击、输入、填表和操作应用与网站，你的屏幕和鼠标可以继续自己用。目前它仅限美国英语用户，面向 Google AI Plus、Pro 与 Ultra 订阅者。
-</description></item>
-<item><title>Linger 把完整 AI 智能体搬回本地电脑</title><link>https://daily.terryso.dev/2026-11-20-linger-local-ai-agent.html</link><guid>https://daily.terryso.dev/2026-11-20-linger-local-ai-agent.html</guid><pubDate>Fri, 20 Nov 2026 08:00:00 +0800</pubDate><description>
-[Linger](https://alphasignal.ai/repo/simplexai-s-linger-runs-a-full-ai-agent-on-your-pc-for-free) 把模型、记忆、工具和编排都搬到了本地电脑上运行。它的主智能体 Another Me 能直接操作本地文件、已登录的 Chrome、收件箱和日历。
 </description></item>
 </channel>
 </rss>
