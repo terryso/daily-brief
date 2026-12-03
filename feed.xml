@@ -2,6 +2,9 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>OpenAI 撤销 Cursor 断供，模型留在 Grok Build</title><link>https://daily.terryso.dev/2026-12-03-openai-reverses-cursor-cutoff.html</link><guid>https://daily.terryso.dev/2026-12-03-openai-reverses-cursor-cutoff.html</guid><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><description>
+OpenAI 与 SpaceX 达成[新协议](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)，撤销了 8 月对 Cursor 的断供决定。协议还把 Astra 开放给更多开发者和企业。
+</description></item>
 <item><title>Shopify 网络访问声明期限延至 12 月 8 日</title><link>https://daily.terryso.dev/2026-12-03-shopify-network-access-deadline.html</link><guid>https://daily.terryso.dev/2026-12-03-shopify-network-access-deadline.html</guid><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><description>
 没交[网络访问](https://team.hybridcod.com/blog/shopify-app-network-access)声明的店面应用，从 12 月 8 日起交不了新版本。2027 年 1 月 1 日它们会被下架，已装的暂时照常运行。
 </description></item>
@@ -148,9 +151,6 @@ Alessandro Masullo 的 940 页纯人工证明在周五数小时内被放出，[�
 </description></item>
 <item><title>Anthropic 数学家称与 Claude 证明了黎曼猜想</title><link>https://daily.terryso.dev/2026-11-21-riemann-hypothesis-claude-proof.html</link><guid>https://daily.terryso.dev/2026-11-21-riemann-hypothesis-claude-proof.html</guid><pubDate>Sat, 21 Nov 2026 08:00:00 +0800</pubDate><description>
 Anthropic 数学家 Levent Alpöge 周五[称与 Claude 发现了黎曼猜想的证明](https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/)，并把证明以 Lean 代码的形式发了出来。 MIT 数学家 Andrew Sutherland 已独立编译了这份 Lean 代码，称这是历史性时刻。
-</description></item>
-<item><title>比特币跌破 60000 美元</title><link>https://daily.terryso.dev/2026-11-21-bitcoin-below-60000.html</link><guid>https://daily.terryso.dev/2026-11-21-bitcoin-below-60000.html</guid><pubDate>Sat, 21 Nov 2026 08:00:00 +0800</pubDate><description>
-比特币周五[跌破 60000 美元](https://coinmarketcap.com/academy/article/bitcoin-below-60k-everything-selling-off)，为 6 月以来首次。CoinShares 研究主管称，这轮下跌更多源于 AI 股抛售，而非加密市场自身的问题。
 </description></item>
 </channel>
 </rss>
