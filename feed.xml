@@ -2,6 +2,9 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>比特币试探 5 万美元，九周连跌在望</title><link>https://daily.terryso.dev/2026-12-05-bitcoin-tests-50000.html</link><guid>https://daily.terryso.dev/2026-12-05-bitcoin-tests-50000.html</guid><pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate><description>
+[比特币](https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally)周四跌至 51,100 美元，创 2024 年 8 月以来新低。美国现货比特币 ETF 当天净流出 7.156 亿美元，是 5 月 27 日以来最多的一天。
+</description></item>
 <item><title>Yegge 迭代六座软件工厂，烧掉半万亿 token</title><link>https://daily.terryso.dev/2026-12-04-yegge-six-software-factories.html</link><guid>https://daily.terryso.dev/2026-12-04-yegge-six-software-factories.html</guid><pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate><description>
 [第一座 Gas Town](https://news.lavx.hu/article/steve-yegge-reveals-six-iterations-of-ai-software-factories-after-half-trillion-token-spend)在 1 月 1 日上线，他称那是世上第一座软件工厂。他至今没放出代码或技术规格。
 </description></item>
@@ -148,9 +151,6 @@ Thinking Machines 发布了[开源权重的 Inkling 2 Mini](https://thinkingmach
 </description></item>
 <item><title>Anthropic 上市次日跌至 88.30 美元</title><link>https://daily.terryso.dev/2026-11-21-anthropic-second-day-drop.html</link><guid>https://daily.terryso.dev/2026-11-21-anthropic-second-day-drop.html</guid><pubDate>Sat, 21 Nov 2026 08:00:00 +0800</pubDate><description>
 Anthropic 上市第二天[收于 88.30 美元](https://dailyaibrief.com/news/anthropic-prices-ipo-at-83-ahead-of-nasdaq-debut-568ms5ij)，已逼近 83 美元的发行价。承销商已全额行使超额配售权，发行规模随之扩大。
-</description></item>
-<item><title>黎曼猜想一日出现两份证明</title><link>https://daily.terryso.dev/2026-11-21-riemann-hypothesis-two-proofs.html</link><guid>https://daily.terryso.dev/2026-11-21-riemann-hypothesis-two-proofs.html</guid><pubDate>Sat, 21 Nov 2026 08:00:00 +0800</pubDate><description>
-Alessandro Masullo 的 940 页纯人工证明在周五数小时内被放出，[美国数学会主席 Ravi Vakil 说这是怕被抢先](https://www.thetimes.com/uk/technology-uk/article/riemann-hypothesis-ai-maths-solved-mf8zhswd7)。两份证明都声称证明了更强的广义黎曼猜想。
 </description></item>
 </channel>
 </rss>
