@@ -2,6 +2,9 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>Yegge 迭代六座软件工厂，烧掉半万亿 token</title><link>https://daily.terryso.dev/2026-12-04-yegge-six-software-factories.html</link><guid>https://daily.terryso.dev/2026-12-04-yegge-six-software-factories.html</guid><pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate><description>
+[第一座 Gas Town](https://news.lavx.hu/article/steve-yegge-reveals-six-iterations-of-ai-software-factories-after-half-trillion-token-spend)在 1 月 1 日上线，他称那是世上第一座软件工厂。他至今没放出代码或技术规格。
+</description></item>
 <item><title>OpenAI 撤销 Cursor 断供，模型留在 Grok Build</title><link>https://daily.terryso.dev/2026-12-03-openai-reverses-cursor-cutoff.html</link><guid>https://daily.terryso.dev/2026-12-03-openai-reverses-cursor-cutoff.html</guid><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><description>
 OpenAI 与 SpaceX 达成[新协议](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)，撤销了 8 月对 Cursor 的断供决定。协议还把 Astra 开放给更多开发者和企业。
 </description></item>
@@ -148,9 +151,6 @@ Anthropic 上市第二天[收于 88.30 美元](https://dailyaibrief.com/news/ant
 </description></item>
 <item><title>黎曼猜想一日出现两份证明</title><link>https://daily.terryso.dev/2026-11-21-riemann-hypothesis-two-proofs.html</link><guid>https://daily.terryso.dev/2026-11-21-riemann-hypothesis-two-proofs.html</guid><pubDate>Sat, 21 Nov 2026 08:00:00 +0800</pubDate><description>
 Alessandro Masullo 的 940 页纯人工证明在周五数小时内被放出，[美国数学会主席 Ravi Vakil 说这是怕被抢先](https://www.thetimes.com/uk/technology-uk/article/riemann-hypothesis-ai-maths-solved-mf8zhswd7)。两份证明都声称证明了更强的广义黎曼猜想。
-</description></item>
-<item><title>Anthropic 数学家称与 Claude 证明了黎曼猜想</title><link>https://daily.terryso.dev/2026-11-21-riemann-hypothesis-claude-proof.html</link><guid>https://daily.terryso.dev/2026-11-21-riemann-hypothesis-claude-proof.html</guid><pubDate>Sat, 21 Nov 2026 08:00:00 +0800</pubDate><description>
-Anthropic 数学家 Levent Alpöge 周五[称与 Claude 发现了黎曼猜想的证明](https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/)，并把证明以 Lean 代码的形式发了出来。 MIT 数学家 Andrew Sutherland 已独立编译了这份 Lean 代码，称这是历史性时刻。
 </description></item>
 </channel>
 </rss>
