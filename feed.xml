@@ -2,6 +2,9 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>MiniMax M4 以 2.74 万亿参数跑上华为芯片</title><link>https://daily.terryso.dev/2026-12-05-minimax-m4-huawei-chips.html</link><guid>https://daily.terryso.dev/2026-12-05-minimax-m4-huawei-chips.html</guid><pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate><description>
+[MiniMax M4](https://maccus.fr/en/minimax-m4-huawei-chips/) 于 12 月 3 日发布，2.74 万亿参数的模型跑在华为昇腾 950DT 芯片上。API 已经上线。
+</description></item>
 <item><title>比特币试探 5 万美元，九周连跌在望</title><link>https://daily.terryso.dev/2026-12-05-bitcoin-tests-50000.html</link><guid>https://daily.terryso.dev/2026-12-05-bitcoin-tests-50000.html</guid><pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate><description>
 [比特币](https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally)周四跌至 51,100 美元，创 2024 年 8 月以来新低。美国现货比特币 ETF 当天净流出 7.156 亿美元，是 5 月 27 日以来最多的一天。
 </description></item>
@@ -148,9 +151,6 @@ Thinking Machines 发布了[开源权重的 Inkling 2 Mini](https://thinkingmach
 </description></item>
 <item><title>英伟达遭遇 18 年来最差一周，SEC 展开调查</title><link>https://daily.terryso.dev/2026-11-21-nvidia-worst-week-sec-investigation.html</link><guid>https://daily.terryso.dev/2026-11-21-nvidia-worst-week-sec-investigation.html</guid><pubDate>Sat, 21 Nov 2026 08:00:00 +0800</pubDate><description>
 [路透社周五披露](https://www.fool.com/investing/2026/11/21/after-its-worst-week-in-18-years-nvidia-now-faces-an-sec-investigation-what-it-means-for-investors/)，美国证交会正在调查英伟达的会计做法，但未说明具体疑点。股价本周累计跌 23%，是 2008 年以来最差的一周。
-</description></item>
-<item><title>Anthropic 上市次日跌至 88.30 美元</title><link>https://daily.terryso.dev/2026-11-21-anthropic-second-day-drop.html</link><guid>https://daily.terryso.dev/2026-11-21-anthropic-second-day-drop.html</guid><pubDate>Sat, 21 Nov 2026 08:00:00 +0800</pubDate><description>
-Anthropic 上市第二天[收于 88.30 美元](https://dailyaibrief.com/news/anthropic-prices-ipo-at-83-ahead-of-nasdaq-debut-568ms5ij)，已逼近 83 美元的发行价。承销商已全额行使超额配售权，发行规模随之扩大。
 </description></item>
 </channel>
 </rss>
