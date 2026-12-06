@@ -2,6 +2,9 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>比特币反弹，重回 47000 美元上方</title><link>https://daily.terryso.dev/2026-12-07-bitcoin-rebounds-above-47000.html</link><guid>https://daily.terryso.dev/2026-12-07-bitcoin-rebounds-above-47000.html</guid><pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate><description>
+[比特币](https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000)周日半小时内跳涨逾 2000 美元，空头挤压是这波急拉的燃料。买盘回流的导火索是 OpenAI 与 Anthropic 的联合声明，称相关加密弱点对公众没有迫在眉睫的威胁。
+</description></item>
 <item><title>OpenAI 与 Anthropic 的未发布模型发现了加密弱点</title><link>https://daily.terryso.dev/2026-12-06-openai-anthropic-post-quantum-discovery.html</link><guid>https://daily.terryso.dev/2026-12-06-openai-anthropic-post-quantum-discovery.html</guid><pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate><description>
 两家在[联合声明](https://openai.com/index/joint-statement-recent-advances-cryptography/)中把自家系统向后量子加密的迁移从几年后提前到 2027 年上半年，关键系统会更早完成。两家不公开发现的方法与具体时间线。
 </description></item>
@@ -148,9 +151,6 @@ Anthropic 11月23日[推出 Claude Ship 测试版](https://techcrunch.com/2026/1
 </description></item>
 <item><title>Fluidkey 恢复服务，须升级至 v1.79.22</title><link>https://daily.terryso.dev/2026-11-22-fluidkey-restores-service-upgrade-v1-79-22.html</link><guid>https://daily.terryso.dev/2026-11-22-fluidkey-restores-service-upgrade-v1-79-22.html</guid><pubDate>Sun, 22 Nov 2026 08:00:00 +0800</pubDate><description>
 [Fluidkey](https://cointime.cloud/en/news/21458.html) 表示服务已恢复，用户须升级至 v1.79.22 才能恢复交易。攻击者在用户打开应用时触发了预先准备好的转账。
-</description></item>
-<item><title>Thinking Machines 发布 Inkling 2 Mini</title><link>https://daily.terryso.dev/2026-11-22-inkling-2-mini.html</link><guid>https://daily.terryso.dev/2026-11-22-inkling-2-mini.html</guid><pubDate>Sun, 22 Nov 2026 08:00:00 +0800</pubDate><description>
-Thinking Machines 发布了[开源权重的 Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/)，它能在 32GB 的 Mac 上离线运行。它把中间 12 层每 token 跑三遍，让小模型在内部多想几步再作答。
 </description></item>
 </channel>
 </rss>
