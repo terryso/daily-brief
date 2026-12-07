@@ -2,6 +2,11 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>NSA 考虑限制 AI 密码学研究</title><link>https://daily.terryso.dev/2026-12-07-nsa-ai-cryptography-restrictions.html</link><guid>https://daily.terryso.dev/2026-12-07-nsa-ai-cryptography-restrictions.html</guid><pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate><description>
+[路透](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/)引述两名知情人士称，美国国家安全局正考虑对 AI 公司的密码学研究出台全面限制：相关研究人员须取得美国政府安全许可，限制商业 AI 用户发现密码算法弱点，重大发现须先送 NSA 过目。Google、OpenAI 与 Anthropic 已应 NSA 要求暂停相关研究，Google 自 11 月起基本停摆，Anthropic 自 10 月起停滞。
+
+OpenAI 与 Anthropic 在周六的联合声明中称，拖慢正当研究拦不住对手取得同样发现。独立安全专家 Christopher Soghoian 称这一努力注定失败，因为外国 AI 公司照样会做这项研究。
+</description></item>
 <item><title>比特币反弹，重回 47000 美元上方</title><link>https://daily.terryso.dev/2026-12-07-bitcoin-rebounds-above-47000.html</link><guid>https://daily.terryso.dev/2026-12-07-bitcoin-rebounds-above-47000.html</guid><pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate><description>
 [比特币](https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000)周日半小时内跳涨逾 2000 美元，空头挤压是这波急拉的燃料。买盘回流的导火索是 OpenAI 与 Anthropic 的联合声明，称相关加密弱点对公众没有迫在眉睫的威胁。
 </description></item>
@@ -148,9 +153,6 @@ Anthropic 11月23日[推出 Claude Ship 测试版](https://techcrunch.com/2026/1
 </description></item>
 <item><title>Apollo 与高盛牵头 440 亿美元 SpaceX GPU 债融资</title><link>https://daily.terryso.dev/2026-11-22-apollo-goldman-44-billion-spacex-gpu-debt-financing.html</link><guid>https://daily.terryso.dev/2026-11-22-apollo-goldman-44-billion-spacex-gpu-debt-financing.html</guid><pubDate>Sun, 22 Nov 2026 08:00:00 +0800</pubDate><description>
 [Apollo 与高盛](https://www.channelnewsasia.com/business/apollo-goldman-lead-44-billion-spacex-gpu-debt-financing-6570241)已为 SpaceX 购买英伟达新一代 Vera Rubin 芯片定价约 440 亿美元债务。需求超过供给，交易因此扩大了规模。
-</description></item>
-<item><title>Fluidkey 恢复服务，须升级至 v1.79.22</title><link>https://daily.terryso.dev/2026-11-22-fluidkey-restores-service-upgrade-v1-79-22.html</link><guid>https://daily.terryso.dev/2026-11-22-fluidkey-restores-service-upgrade-v1-79-22.html</guid><pubDate>Sun, 22 Nov 2026 08:00:00 +0800</pubDate><description>
-[Fluidkey](https://cointime.cloud/en/news/21458.html) 表示服务已恢复，用户须升级至 v1.79.22 才能恢复交易。攻击者在用户打开应用时触发了预先准备好的转账。
 </description></item>
 </channel>
 </rss>
