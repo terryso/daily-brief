@@ -2,6 +2,11 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>比特币反弹是空头回补</title><link>https://daily.terryso.dev/2026-12-08-bitcoin-rebound-short-covering.html</link><guid>https://daily.terryso.dev/2026-12-08-bitcoin-rebound-short-covering.html</guid><pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate><description>
+比特币周末从约 4.08 万美元的低点反弹至 4.7 万美元上方，但买盘主要来自空头回补而非新资金。CoinGlass 数据显示，24 小时内比特币期货爆仓中空头约占三分之二、约 2.2 亿美元；周日空头爆仓一度占到总爆仓的三分之二以上。
+
+与此同时，美国现货比特币 ETF 上周（11 月 30 日至 12 月 4 日）净流出 18 亿美元，为史上第二大单周流出，其中贝莱德 IBIT 一家就占 15.4 亿美元。反弹的导火索是 OpenAI 与 Anthropic 的联合声明，称相关加密弱点对公众没有迫在眉睫的威胁——[消息面松了口气，但钱还没回来](https://www.ainvest.com/news/bitcoin-rose-4-point-87-percent-while-etfs-lost-1-point-8-billion-who-paid-2612/)。
+</description></item>
 <item><title>NSA 考虑限制 AI 密码学研究</title><link>https://daily.terryso.dev/2026-12-07-nsa-ai-cryptography-restrictions.html</link><guid>https://daily.terryso.dev/2026-12-07-nsa-ai-cryptography-restrictions.html</guid><pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate><description>
 [路透](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/)引述两名知情人士称，美国国家安全局正考虑对 AI 公司的密码学研究出台全面限制：相关研究人员须取得美国政府安全许可，限制商业 AI 用户发现密码算法弱点，重大发现须先送 NSA 过目。Google、OpenAI 与 Anthropic 已应 NSA 要求暂停相关研究，Google 自 11 月起基本停摆，Anthropic 自 10 月起停滞。
 
@@ -150,9 +155,6 @@ Anthropic 11月23日[推出 Claude Ship 测试版](https://techcrunch.com/2026/1
 </description></item>
 <item><title>比特币从 5.5 万美元反弹回 6 万美元上方</title><link>https://daily.terryso.dev/2026-11-23-bitcoin-rebounds-above-60000-after-55k.html</link><guid>https://daily.terryso.dev/2026-11-23-bitcoin-rebounds-above-60000-after-55k.html</guid><pubDate>Mon, 23 Nov 2026 08:00:00 +0800</pubDate><description>
 [比特币](https://crypto.news/bitcoin-price-rebounds-55k-2-7b-liquidations/)暴跌导致 24 小时内约 27 亿美元杠杆仓位被清算，是史上第 11 大清算事件。Michaël van de Poppe 称这更像一次反弹，而非底部确认。
-</description></item>
-<item><title>Apollo 与高盛牵头 440 亿美元 SpaceX GPU 债融资</title><link>https://daily.terryso.dev/2026-11-22-apollo-goldman-44-billion-spacex-gpu-debt-financing.html</link><guid>https://daily.terryso.dev/2026-11-22-apollo-goldman-44-billion-spacex-gpu-debt-financing.html</guid><pubDate>Sun, 22 Nov 2026 08:00:00 +0800</pubDate><description>
-[Apollo 与高盛](https://www.channelnewsasia.com/business/apollo-goldman-lead-44-billion-spacex-gpu-debt-financing-6570241)已为 SpaceX 购买英伟达新一代 Vera Rubin 芯片定价约 440 亿美元债务。需求超过供给，交易因此扩大了规模。
 </description></item>
 </channel>
 </rss>
