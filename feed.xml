@@ -2,6 +2,13 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>英伟达、微软、OpenAI 与 Notion 组建 AI 智能体互通联盟</title><link>https://daily.terryso.dev/2026-12-08-ai-interoperable-context-consortium.html</link><guid>https://daily.terryso.dev/2026-12-08-ai-interoperable-context-consortium.html</guid><pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate><description>
+英伟达、微软、OpenAI 与 Notion 成立了 Interoperable Context 工作组，要让技能、插件与指令在不同智能体之间通用。一个智能体的上下文包括它处理的文件、用户给的指令、生成的输出，以及扩展能力的技能和插件——今天这些东西换一个智能体往往读不懂，靠人工转格式或再跑一遍工具来凑，费时、费钱，还可能幻觉。
+
+工作组的做法是定通用格式：已有标准的就采用并扩展，没有的就一起新定，MCP、AGENTS.md、Agent Plugins 这些现成规范都在底座上。微软与 OpenAI 此前已合作做过 Agent Plugins 通用插件格式，OpenAI 还主导了 AGENTS.md。
+
+缺口也很显眼：做出 MCP 与 Agent Skills 的 Anthropic 不在创始名单里。公开信同时把对话记录、记忆与个性化划在互通范围之外——换工具可以，换一个智能体就得从头认识你。
+</description></item>
 <item><title>比特币反弹是空头回补</title><link>https://daily.terryso.dev/2026-12-08-bitcoin-rebound-short-covering.html</link><guid>https://daily.terryso.dev/2026-12-08-bitcoin-rebound-short-covering.html</guid><pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate><description>
 比特币周末从约 4.08 万美元的低点反弹至 4.7 万美元上方，但买盘主要来自空头回补而非新资金。CoinGlass 数据显示，24 小时内比特币期货爆仓中空头约占三分之二、约 2.2 亿美元；周日空头爆仓一度占到总爆仓的三分之二以上。
 
@@ -152,9 +159,6 @@ Anthropic 11月23日[推出 Claude Ship 测试版](https://techcrunch.com/2026/1
 </description></item>
 <item><title>英伟达面临美国会计调查</title><link>https://daily.terryso.dev/2026-11-23-nvidia-sec-accounting-probe.html</link><guid>https://daily.terryso.dev/2026-11-23-nvidia-sec-accounting-probe.html</guid><pubDate>Mon, 23 Nov 2026 08:00:00 +0800</pubDate><description>
 英伟达股价周五暴跌 14%。美国证券交易委员会的执法人员正在审查[英伟达的会计问题](https://techxplore.com/news/2026-11-nvidia-accounting-probe-deepening-turmoil.html)。
-</description></item>
-<item><title>比特币从 5.5 万美元反弹回 6 万美元上方</title><link>https://daily.terryso.dev/2026-11-23-bitcoin-rebounds-above-60000-after-55k.html</link><guid>https://daily.terryso.dev/2026-11-23-bitcoin-rebounds-above-60000-after-55k.html</guid><pubDate>Mon, 23 Nov 2026 08:00:00 +0800</pubDate><description>
-[比特币](https://crypto.news/bitcoin-price-rebounds-55k-2-7b-liquidations/)暴跌导致 24 小时内约 27 亿美元杠杆仓位被清算，是史上第 11 大清算事件。Michaël van de Poppe 称这更像一次反弹，而非底部确认。
 </description></item>
 </channel>
 </rss>
