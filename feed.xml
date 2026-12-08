@@ -2,6 +2,13 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>ZETA 单日暴涨 113%</title><link>https://daily.terryso.dev/2026-12-09-zeta-surges-113-solana-migration.html</link><guid>https://daily.terryso.dev/2026-12-09-zeta-surges-113-solana-migration.html</guid><pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate><description>
+ZetaChain 的 ZETA 单日大涨 112.92%，报 0.0903 美元，一天之内价格翻了一倍多，从 11 月约 0.02 美元的低点一路收复，盘中最高触及 0.0927 美元。
+
+涨势的另一面是原链的终点：ZetaChain 今天做最后一次区块链快照（区块 20,755,000），随后原 Layer 1 永久停运，余额按 1:1 迁往 Solana。Upbit、OKX、Bybit、Crypto.com、Bitget、KuCoin、Bithumb 七家交易所确认会自动转换符合条件的客户余额；Coinbase 与 Gate 走另一条路，转成以太坊上的 ZETA。项目方还计划 2027 年每月销毁约 460 万枚 ZETA，全年约 5500 万枚——那是原链停运后不再发放的验证者奖励，不直接削减现有流通量。
+
+同一天，ZetaChain 的隐私 AI 平台 ZetaLabs 也上线。技术面上 RSI 87.92，已进入超买区，上方阻力在 0.0927 美元与 0.10 美元。
+</description></item>
 <item><title>英伟达、微软、OpenAI 与 Notion 组建 AI 智能体互通联盟</title><link>https://daily.terryso.dev/2026-12-08-ai-interoperable-context-consortium.html</link><guid>https://daily.terryso.dev/2026-12-08-ai-interoperable-context-consortium.html</guid><pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate><description>
 英伟达、微软、OpenAI 与 Notion 成立了 Interoperable Context 工作组，要让技能、插件与指令在不同智能体之间通用。一个智能体的上下文包括它处理的文件、用户给的指令、生成的输出，以及扩展能力的技能和插件——今天这些东西换一个智能体往往读不懂，靠人工转格式或再跑一遍工具来凑，费时、费钱，还可能幻觉。
 
@@ -156,9 +163,6 @@ Anthropic 11月23日[推出 Claude Ship 测试版](https://techcrunch.com/2026/1
 </description></item>
 <item><title>Lean 认证黎曼猜想证明正确</title><link>https://daily.terryso.dev/2026-11-23-lean-certifies-riemann-hypothesis-proof.html</link><guid>https://daily.terryso.dev/2026-11-23-lean-certifies-riemann-hypothesis-proof.html</guid><pubDate>Mon, 23 Nov 2026 08:00:00 +0800</pubDate><description>
 按[联合声明](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/?ref=explainx)的说法，导出的证明已由 Lean 官方内核以及 con-leche、con-ron 等多个独立检查器核验。但这份认证来自机器核验，人类数学家对证明思路的理解与评议仍在后面。
-</description></item>
-<item><title>英伟达面临美国会计调查</title><link>https://daily.terryso.dev/2026-11-23-nvidia-sec-accounting-probe.html</link><guid>https://daily.terryso.dev/2026-11-23-nvidia-sec-accounting-probe.html</guid><pubDate>Mon, 23 Nov 2026 08:00:00 +0800</pubDate><description>
-英伟达股价周五暴跌 14%。美国证券交易委员会的执法人员正在审查[英伟达的会计问题](https://techxplore.com/news/2026-11-nvidia-accounting-probe-deepening-turmoil.html)。
 </description></item>
 </channel>
 </rss>
