@@ -2,6 +2,13 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>比特币重回 5 万美元</title><link>https://daily.terryso.dev/2026-12-10-bitcoin-retakes-50000.html</link><guid>https://daily.terryso.dev/2026-12-10-bitcoin-retakes-50000.html</guid><pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate><description>
+12 月 9 日盘中，比特币最高冲到 50,873.12 美元，重新站上 5 万美元关口，为 12 月 4 日以来首次。四天累计涨超 15%，此前数周持续走弱、价格一度逼近 4 万美元区域。
+
+这波上涨由空头回补点火：CoinGlass 数据显示，24 小时内全网加密货币空头爆仓约 3.2 亿美元，其中比特币占大头。交易员回补空头的同时新买家进场，交易所未平仓合约升至约 174 亿美元；美国现货比特币 ETF 周二净流入 4.181 亿美元。反弹也把币价推回长期持有者已实现价格 47,568 美元上方，约 4.9 万美元时长期持有者整体重回账面盈利，MVRV 约 1.03。
+
+宏观面也有所缓和：美国 10 年期国债收益率回落到 5.00% 下方，美元指数从年内高点 105 附近回落。市场预计美联储加息 25 个基点的概率超过 94%，决议后关注更新的经济预测与 2027 年前瞻指引。技术面看，上方阻力在 5.2 万美元，Glassnode 显示该价位附近约有 6,100 万美元卖单；短线枢轴 4.75 万美元，关键支撑 4.13 万美元，整体下降趋势线仍在。
+</description></item>
 <item><title>Anthropic 禁止用 Claude 研发破解加密的新方法</title><link>https://daily.terryso.dev/2026-12-09-anthropic-bars-claude-encryption-research.html</link><guid>https://daily.terryso.dev/2026-12-09-anthropic-bars-claude-encryption-research.html</guid><pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate><description>
 Anthropic 周二更新了使用政策：禁止用 Claude 开发破解广泛使用密码学的新方法或改进方法，并扩大了网络安全防护来执行这条禁令。
 
@@ -164,9 +171,6 @@ Anthropic 11月24日[把 Skills over MCP 推入公开测试](https://claude.com/
 </description></item>
 <item><title>Claude Ship 让 AI 审查、修复并批准代码变更</title><link>https://daily.terryso.dev/2026-11-25-claude-ship-ai-review-fix-approve-code-changes.html</link><guid>https://daily.terryso.dev/2026-11-25-claude-ship-ai-review-fix-approve-code-changes.html</guid><pubDate>Wed, 25 Nov 2026 08:00:00 +0800</pubDate><description>
 Anthropic 11月23日[推出 Claude Ship 测试版](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/)，起因是自家团队里 Claude 已经写了大部分代码，审查和批准成了瓶颈。批准按团队写在仓库里的策略文件执行。
-</description></item>
-<item><title>Ladybird 首个 alpha：一个从零写的浏览器</title><link>https://daily.terryso.dev/2026-11-24-ladybird-first-alpha-browser.html</link><guid>https://daily.terryso.dev/2026-11-24-ladybird-first-alpha-browser.html</guid><pubDate>Tue, 24 Nov 2026 08:00:00 +0800</pubDate><description>
-[Ladybird 的首个 alpha](https://www.neowin.net/news/ladybirds-first-alpha-brings-a-truly-independent-browser-to-macos-and-linux/) 已上线 macOS 和 Linux。它走滚动更新通道，新版本会自动推送。
 </description></item>
 </channel>
 </rss>
