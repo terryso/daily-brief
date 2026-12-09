@@ -2,6 +2,13 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>Anthropic 禁止用 Claude 研发破解加密的新方法</title><link>https://daily.terryso.dev/2026-12-09-anthropic-bars-claude-encryption-research.html</link><guid>https://daily.terryso.dev/2026-12-09-anthropic-bars-claude-encryption-research.html</guid><pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate><description>
+Anthropic 周二更新了使用政策：禁止用 Claude 开发破解广泛使用密码学的新方法或改进方法，并扩大了网络安全防护来执行这条禁令。
+
+背景是模型的高等数学能力正在加速提升，安全研究者担心它们最终能帮人破解保护银行、通讯和政府通信的加密。新的防护已在 Claude Opus 5.5、Fable 5.2 与 Mythos 5.2 上线，适用于所有客户，包括网络安全验证计划的成员。
+
+路透周一曾报道，美国国家安全局正在考虑限制 AI 驱动的密码学研究，Anthropic 与 OpenAI 已应要求暂停了部分相关工作。这次的政策更新，是同一件事的下一章。
+</description></item>
 <item><title>ZETA 单日暴涨 113%</title><link>https://daily.terryso.dev/2026-12-09-zeta-surges-113-solana-migration.html</link><guid>https://daily.terryso.dev/2026-12-09-zeta-surges-113-solana-migration.html</guid><pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate><description>
 ZetaChain 的 ZETA 单日大涨 112.92%，报 0.0903 美元，一天之内价格翻了一倍多，从 11 月约 0.02 美元的低点一路收复，盘中最高触及 0.0927 美元。
 
@@ -160,9 +167,6 @@ Anthropic 11月23日[推出 Claude Ship 测试版](https://techcrunch.com/2026/1
 </description></item>
 <item><title>Ladybird 首个 alpha：一个从零写的浏览器</title><link>https://daily.terryso.dev/2026-11-24-ladybird-first-alpha-browser.html</link><guid>https://daily.terryso.dev/2026-11-24-ladybird-first-alpha-browser.html</guid><pubDate>Tue, 24 Nov 2026 08:00:00 +0800</pubDate><description>
 [Ladybird 的首个 alpha](https://www.neowin.net/news/ladybirds-first-alpha-brings-a-truly-independent-browser-to-macos-and-linux/) 已上线 macOS 和 Linux。它走滚动更新通道，新版本会自动推送。
-</description></item>
-<item><title>Lean 认证黎曼猜想证明正确</title><link>https://daily.terryso.dev/2026-11-23-lean-certifies-riemann-hypothesis-proof.html</link><guid>https://daily.terryso.dev/2026-11-23-lean-certifies-riemann-hypothesis-proof.html</guid><pubDate>Mon, 23 Nov 2026 08:00:00 +0800</pubDate><description>
-按[联合声明](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/?ref=explainx)的说法，导出的证明已由 Lean 官方内核以及 con-leche、con-ron 等多个独立检查器核验。但这份认证来自机器核验，人类数学家对证明思路的理解与评议仍在后面。
 </description></item>
 </channel>
 </rss>
