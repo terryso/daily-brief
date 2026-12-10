@@ -2,6 +2,12 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>Ultra 订阅可在七款第三方编程工具里用 Gemini 4</title><link>https://daily.terryso.dev/2026-12-10-ultra-gemini-4-coding-tools.html</link><guid>https://daily.terryso.dev/2026-12-10-ultra-gemini-4-coding-tools.html</guid><pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate><description>
+12 月 9 日，Google 启动为期 30 天的试点：Google AI Ultra 订阅者可在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode、Pi 这七款第三方编程工具里直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。订阅者获得一份单独的月度额度，不影响 Antigravity、Gemini 应用和 AI Studio 的现有额度。
+
+接入后可用四款模型：Gemini 4 Neon（深度推理）、Gemini 4 Carbon（最强的长周期推理）、Gemini 4 Hydrogen（日常交互的速度与效率）、Gemini 3.5 Flash-Lite（低延迟的轻量后台任务）。连接方式是在工具的模型设置里选 Google AI Ultra plan，经系统浏览器用绑定订阅的个人 Google 账号授权；授权只给推理权限，不触及 Gmail、Google Drive、Google Chat、账单或 API 密钥。
+
+适用范围有限：仅个人 Ultra 订阅者及家庭计划管理员（个人 @gmail.com 账</description></item>
 <item><title>比特币重回 5 万美元</title><link>https://daily.terryso.dev/2026-12-10-bitcoin-retakes-50000.html</link><guid>https://daily.terryso.dev/2026-12-10-bitcoin-retakes-50000.html</guid><pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate><description>
 12 月 9 日盘中，比特币最高冲到 50,873.12 美元，重新站上 5 万美元关口，为 12 月 4 日以来首次。四天累计涨超 15%，此前数周持续走弱、价格一度逼近 4 万美元区域。
 
@@ -168,9 +174,6 @@ OpenAI[修正了 GPT-6.2 Astra 的计费错误](https://warden.veritai.ch/news/o
 </description></item>
 <item><title>MCP 服务器现在能自带 skills</title><link>https://daily.terryso.dev/2026-11-26-mcp-server-skills.html</link><guid>https://daily.terryso.dev/2026-11-26-mcp-server-skills.html</guid><pubDate>Thu, 26 Nov 2026 08:00:00 +0800</pubDate><description>
 Anthropic 11月24日[把 Skills over MCP 推入公开测试](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)，MCP 服务器现在能随工具一起发布 skills。首批例子里就有 Shopify：Claude 能靠它从头到尾设计和更新一家网店。
-</description></item>
-<item><title>Claude Ship 让 AI 审查、修复并批准代码变更</title><link>https://daily.terryso.dev/2026-11-25-claude-ship-ai-review-fix-approve-code-changes.html</link><guid>https://daily.terryso.dev/2026-11-25-claude-ship-ai-review-fix-approve-code-changes.html</guid><pubDate>Wed, 25 Nov 2026 08:00:00 +0800</pubDate><description>
-Anthropic 11月23日[推出 Claude Ship 测试版](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/)，起因是自家团队里 Claude 已经写了大部分代码，审查和批准成了瓶颈。批准按团队写在仓库里的策略文件执行。
 </description></item>
 </channel>
 </rss>
