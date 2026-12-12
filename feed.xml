@@ -2,6 +2,12 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>GPT-6.3 Astra 上线，能听会看还能独自干上一天</title><link>https://daily.terryso.dev/2026-12-12-gpt-6-3-astra-launch.html</link><guid>https://daily.terryso.dev/2026-12-12-gpt-6-3-astra-launch.html</guid><pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate><description>
+[OpenAI 发布 GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)，新旗舰即日起向 ChatGPT 与 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户推送，API 里叫 `gpt-6.3-astra`。API 价格与上一代相同：输入每百万 token 8 美元、缓存输入 0.40 美元、输出 40 美元；Plus、Pro、Business 的用量上限涨到 GPT-6.2 的 3 倍，API 标准与快速模式的服务速度快了 25%。
+
+跑分上，Terminal-Bench 4.1 拿到 67.3%，高于 Gemini 4 Neon 的 61.2% 和 Claude Fable 5.2 的 65.8%，单任务成本 4.40 美元，约为 Fable 49.98 美元的十一分之一。代码迁移基准 Vals Code Migration 89.6%，也是新高。
+
+两个新能力更值得看。一是原生音视频理解：模型第一次能直接感知动态与声音，不再靠转写文本或视频静帧，能听出语气</description></item>
 <item><title>比特币跌破 4.7 万美元</title><link>https://daily.terryso.dev/2026-12-11-bitcoin-falls-below-47000.html</link><guid>https://daily.terryso.dev/2026-12-11-bitcoin-falls-below-47000.html</guid><pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate><description>
 12 月 11 日凌晨，比特币一度跌到 46,773.90 美元，把前一天的反弹吐了回去，总市值跌破 1 万亿美元。美联储 12 月 9 日加息 25 个基点后币价短暂企稳，但 12 月 10 日公布的 11 月美国通胀数据让市场改了主意：年率钉在 3.7%，核心通胀 2.9%，没有明显降温。数据公布后比特币先冲到 48,823 美元，几分钟内反转，14 小时里滑到 46,773.90 美元。
 
@@ -175,9 +181,6 @@ UGREEN 黑五闪购里，[Nexode Pro 160W 充电器](https://www.gizmochina.com/
 </description></item>
 <item><title>GPT-6.2 的用量上限来得更快了</title><link>https://daily.terryso.dev/2026-11-27-gpt-62-usage-limits.html</link><guid>https://daily.terryso.dev/2026-11-27-gpt-62-usage-limits.html</guid><pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate><description>
 OpenAI[修正了 GPT-6.2 Astra 的计费错误](https://warden.veritai.ch/news/openai-says-corrected-usage-accounting-will-make-gpt-62-limits-arrive-sooner)，同一份工作现在会比上周快 40% 触到用量上限。Go、Plus、Pro 和 Business 的订阅者会得到一次存着用的额度重置，一个月内都可以用。
-</description></item>
-<item><title>Google 要求 AI 智能体 2027 年 2 月 1 日前改走 MCP</title><link>https://daily.terryso.dev/2026-11-26-google-workspace-mcp-deadline.html</link><guid>https://daily.terryso.dev/2026-11-26-google-workspace-mcp-deadline.html</guid><pubDate>Thu, 26 Nov 2026 08:00:00 +0800</pubDate><description>
-[Workspace MCP 服务器和 Workspace CLI 正式可用](https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise)，覆盖 Gmail、Drive 等 Workspace 应用。发邮件、改动 Drive 共享权限这类敏感操作，仍需人工确认才能执行。
 </description></item>
 </channel>
 </rss>
