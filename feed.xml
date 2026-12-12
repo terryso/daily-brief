@@ -2,6 +2,12 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>比特币重回 4.7 万美元，TD Cowen 下调目标 34.6%</title><link>https://daily.terryso.dev/2026-12-12-bitcoin-reclaims-47000.html</link><guid>https://daily.terryso.dev/2026-12-12-bitcoin-reclaims-47000.html</guid><pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate><description>
+[比特币周六盘中最高触及 47,646 美元](https://news.bitcoin.com/market-updates/bitcoin-price-47k-scaramucci-low-30000s-td-cowen-104k/)，较前一日涨约 1.38%，收复 4.7 万美元。但距 2025 年 10 月约 12.6 万美元的历史高点，它仍跌去六成多。这一轮的路径很陡：11 月 30 日那周从 61,500 美元砸到 40,832 美元，创近两年新低；12 月 9 日反弹到 51,100 美元，美联储加息后 12 月 10 日又跌 7%。
+
+Skybridge Capital 创始人 Anthony Scaramucci 对彭博表示，若历史重演、恐慌抛售出现，价格可能被推向 3 万美元出头——按过去周期峰谷跌幅超 75% 算，12.6 万美元的 75% 跌幅正好落在 31,500 美元。不过他本人仍做多比特币和 Solana，平均持仓成本约 6,000 美元，理由是现货 ETF 和机构买盘让这一轮回撤比以往温和，尽管它已是比特币历史上最长的一轮。
+
+华尔街在实时下调估值。T</description></item>
 <item><title>GPT-6.3 Astra 上线，能听会看还能独自干上一天</title><link>https://daily.terryso.dev/2026-12-12-gpt-6-3-astra-launch.html</link><guid>https://daily.terryso.dev/2026-12-12-gpt-6-3-astra-launch.html</guid><pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate><description>
 [OpenAI 发布 GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)，新旗舰即日起向 ChatGPT 与 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户推送，API 里叫 `gpt-6.3-astra`。API 价格与上一代相同：输入每百万 token 8 美元、缓存输入 0.40 美元、输出 40 美元；Plus、Pro、Business 的用量上限涨到 GPT-6.2 的 3 倍，API 标准与快速模式的服务速度快了 25%。
 
@@ -178,9 +184,6 @@ UGREEN 黑五闪购里，[Nexode Pro 160W 充电器](https://www.gizmochina.com/
 </description></item>
 <item><title>Anker 黑五全场最高 49% off</title><link>https://daily.terryso.dev/2026-11-27-anker-black-friday-49-off.html</link><guid>https://daily.terryso.dev/2026-11-27-anker-black-friday-49-off.html</guid><pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate><description>
 [Anker 官网黑五大促](https://www.anker.com/black-friday-sale?ref=image_hero_banner&amp;ranMID=43469&amp;ranEAID=J2shFQg6J%2FU&amp;utm_source=rakuten&amp;utm_medium=affiliate&amp;utm_content=1_1345549_MacRumors.com&amp;utm_campaign=J2shFQg6J%2FU&amp;ranSiteID=J2shFQg6J_U-t.VN9r_k2bVj3x1IzDDJDQ)全场最高 49% off，11 月 30 日结束。套装最高 33% off，售完为止。
-</description></item>
-<item><title>GPT-6.2 的用量上限来得更快了</title><link>https://daily.terryso.dev/2026-11-27-gpt-62-usage-limits.html</link><guid>https://daily.terryso.dev/2026-11-27-gpt-62-usage-limits.html</guid><pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate><description>
-OpenAI[修正了 GPT-6.2 Astra 的计费错误](https://warden.veritai.ch/news/openai-says-corrected-usage-accounting-will-make-gpt-62-limits-arrive-sooner)，同一份工作现在会比上周快 40% 触到用量上限。Go、Plus、Pro 和 Business 的订阅者会得到一次存着用的额度重置，一个月内都可以用。
 </description></item>
 </channel>
 </rss>
