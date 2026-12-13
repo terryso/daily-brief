@@ -2,6 +2,11 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>Agent 写 1 个 token，先读约 154 个</title><link>https://daily.terryso.dev/2026-12-13-agent-token-154.html</link><guid>https://daily.terryso.dev/2026-12-13-agent-token-154.html</guid><pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate><description>
+只有 590 粉的 @datasciocean [拆了 SWE-bench 轨迹的账单](https://www.threads.com/@datasciocean/post/DgypUwHAYAL)，样本是 16,000 条轨迹。结论很直白：agent 每写出 1 个 token，要先读入约 154 个。输出不是成本中心，上下文重读才是。
+
+它给的做法是回收上下文：切换阶段时清掉探索阶段的输出，把早期对话压成摘要，让后续重读量降到原来的约一成。换句话说，长会话里真正烧钱的不是模型想得多，而是它每一步都要把前面所有东西再读一遍。
+</description></item>
 <item><title>比特币重回 4.7 万美元，TD Cowen 下调目标 34.6%</title><link>https://daily.terryso.dev/2026-12-12-bitcoin-reclaims-47000.html</link><guid>https://daily.terryso.dev/2026-12-12-bitcoin-reclaims-47000.html</guid><pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate><description>
 [比特币周六盘中最高触及 47,646 美元](https://news.bitcoin.com/market-updates/bitcoin-price-47k-scaramucci-low-30000s-td-cowen-104k/)，较前一日涨约 1.38%，收复 4.7 万美元。但距 2025 年 10 月约 12.6 万美元的历史高点，它仍跌去六成多。这一轮的路径很陡：11 月 30 日那周从 61,500 美元砸到 40,832 美元，创近两年新低；12 月 9 日反弹到 51,100 美元，美联储加息后 12 月 10 日又跌 7%。
 
@@ -181,9 +186,6 @@ UGREEN 黑五闪购里，[Nexode Pro 160W 充电器](https://www.gizmochina.com/
 </description></item>
 <item><title>Anthropic 把 Messages API 从 Python 迁到了 Rust</title><link>https://daily.terryso.dev/2026-11-27-anthropic-messages-api-rust.html</link><guid>https://daily.terryso.dev/2026-11-27-anthropic-messages-api-rust.html</guid><pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate><description>
 [Anthropic 的工程文章](https://www.anthropic.com/research/migrating-api-to-rust)说，Messages API 迁到 Rust 后，每请求 CPU 少了约 70%。Anthropic 把线上 Python 版当作判据，用影子比对逐个修掉差异才敢切流量。
-</description></item>
-<item><title>Anker 黑五全场最高 49% off</title><link>https://daily.terryso.dev/2026-11-27-anker-black-friday-49-off.html</link><guid>https://daily.terryso.dev/2026-11-27-anker-black-friday-49-off.html</guid><pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate><description>
-[Anker 官网黑五大促](https://www.anker.com/black-friday-sale?ref=image_hero_banner&amp;ranMID=43469&amp;ranEAID=J2shFQg6J%2FU&amp;utm_source=rakuten&amp;utm_medium=affiliate&amp;utm_content=1_1345549_MacRumors.com&amp;utm_campaign=J2shFQg6J%2FU&amp;ranSiteID=J2shFQg6J_U-t.VN9r_k2bVj3x1IzDDJDQ)全场最高 49% off，11 月 30 日结束。套装最高 33% off，售完为止。
 </description></item>
 </channel>
 </rss>
