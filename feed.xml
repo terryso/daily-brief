@@ -2,6 +2,11 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>未开 IP 白名单的 Shopify 公开应用将被卸载</title><link>https://daily.terryso.dev/2026-12-14-shopify-ip-allowlist-uninstall.html</link><guid>https://daily.terryso.dev/2026-12-14-shopify-ip-allowlist-uninstall.html</guid><pubDate>Mon, 14 Dec 2026 08:00:00 +0800</pubDate><description>
+Shopify 公告：未开启 [IP 白名单强制执行](https://shopify.dev/changelog/posts/public-apps-without-an-ip-allowlist-will-be-uninstalled)的公开应用，开发商须在 12 月 14 日 23:59 ET 前开启，否则 Shopify 将从 12 月 15 日起通知装了这些应用的商家，告知应用将在 30 天后被移除。
+
+仍未开启的应用会在 2027 年 1 月 15 日被撤销 API 访问、从所有商家店铺卸载，并从 Shopify App Store 永久下架。这类应用自 11 月 20 日起已被下架并禁止新安装。开发商在 12 月 15 日至 2027 年 1 月 14 日 23:59 ET 之间补开强制执行，应用可保留、商家后台的通知也会撤下，只是部分商家可能已经自行卸载。
+</description></item>
 <item><title>Agent 写 1 个 token，先读约 154 个</title><link>https://daily.terryso.dev/2026-12-13-agent-token-154.html</link><guid>https://daily.terryso.dev/2026-12-13-agent-token-154.html</guid><pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate><description>
 只有 590 粉的 @datasciocean [拆了 SWE-bench 轨迹的账单](https://www.threads.com/@datasciocean/post/DgypUwHAYAL)，样本是 16,000 条轨迹。结论很直白：agent 每写出 1 个 token，要先读入约 154 个。输出不是成本中心，上下文重读才是。
 
@@ -183,9 +188,6 @@ UGREEN 黑五闪购里，[Nexode Pro 160W 充电器](https://www.gizmochina.com/
 </description></item>
 <item><title>Baseus 黑五大促，全年最低价</title><link>https://daily.terryso.dev/2026-11-28-baseus-black-friday-deals.html</link><guid>https://daily.terryso.dev/2026-11-28-baseus-black-friday-deals.html</guid><pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate><description>
 [满 $129 减 $30](https://www.baseus.com/pages/black-friday-deals-2026?utm_source=fb&amp;utm_medium=cpc&amp;utm_campaign=ava&amp;utm_id=metaads&amp;utm_term=ava&amp;fbclid=fbclid)是 Baseus 黑五的最高一档满减，优惠到 12 月 6 日截止。下单还自动参加抽奖，奖品是价值 $329 的惊喜盒。
-</description></item>
-<item><title>Anthropic 把 Messages API 从 Python 迁到了 Rust</title><link>https://daily.terryso.dev/2026-11-27-anthropic-messages-api-rust.html</link><guid>https://daily.terryso.dev/2026-11-27-anthropic-messages-api-rust.html</guid><pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate><description>
-[Anthropic 的工程文章](https://www.anthropic.com/research/migrating-api-to-rust)说，Messages API 迁到 Rust 后，每请求 CPU 少了约 70%。Anthropic 把线上 Python 版当作判据，用影子比对逐个修掉差异才敢切流量。
 </description></item>
 </channel>
 </rss>
