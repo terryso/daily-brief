@@ -2,6 +2,10 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>Claude Code 2.1.347 有五处破坏性变更</title><link>https://daily.terryso.dev/2026-12-16-claude-code-2-1-347-breaking-changes.html</link><guid>https://daily.terryso.dev/2026-12-16-claude-code-2-1-347-breaking-changes.html</guid><pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate><description>
+Anthropic 12 月 14 日发布 Claude Code [2.1.347](https://aftergradient.com/news/2026/12/claude-code-2-1-346-to-2-1-347-release-notes)，共 109 项变更，其中五处在官方 changelog 里明确标为 breaking。
+
+影响面最大的一条：设了 `CLAUDE_CONFIG_DIR` 后，`~/.claude` 里的指令不再加载。想保留全局指令，要在该目录的 `CLAUDE.md` 里加上 `@~/.claude/CLAUDE.md`，并把 `rules` 链接到 `~/.claude/rules`。其余四处：TLS 拒绝未标记为证书颁发机构、或用途受限的受信根/中间证书，需重新签发；`Bash(rm *)`、`Bash(sed *)` 这类放行规则不再覆盖经 `xargs` 执行的命令，会改为询问，`claude -p` 无人值守模式下直接拒绝；Agent SDK 应用和 Claude Code GitHub Actions 里，带 `$`、括号等 shel</description></item>
 <item><title>未开 IP 白名单的 Shopify 公开应用将被卸载</title><link>https://daily.terryso.dev/2026-12-14-shopify-ip-allowlist-uninstall.html</link><guid>https://daily.terryso.dev/2026-12-14-shopify-ip-allowlist-uninstall.html</guid><pubDate>Mon, 14 Dec 2026 08:00:00 +0800</pubDate><description>
 Shopify 公告：未开启 [IP 白名单强制执行](https://shopify.dev/changelog/posts/public-apps-without-an-ip-allowlist-will-be-uninstalled)的公开应用，开发商须在 12 月 14 日 23:59 ET 前开启，否则 Shopify 将从 12 月 15 日起通知装了这些应用的商家，告知应用将在 30 天后被移除。
 
@@ -185,9 +189,6 @@ UGREEN 黑五闪购里，[Nexode Pro 160W 充电器](https://www.gizmochina.com/
 </description></item>
 <item><title>Gemini 4 Carbon 12 月 1 日起翻倍</title><link>https://daily.terryso.dev/2026-11-28-gemini-4-carbon-price-doubles.html</link><guid>https://daily.terryso.dev/2026-11-28-gemini-4-carbon-price-doubles.html</guid><pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate><description>
 [Gemini 4 Carbon 的介绍价](https://yonkersdailynews.com/stories/gemini-4-carbon-vs-gemini-4-hydrogen-vs-gemini-4-neon-pricing-api-deadlines-and-access-tiers,2277381)只到 11 月 30 日，12 月 1 日起每百万 token 从 $2/$10 涨到 $4/$20。届时定价 $3/$15 的 Gemini 4 Neon 反而比 Carbon 便宜 25%，是重活的平替。
-</description></item>
-<item><title>Baseus 黑五大促，全年最低价</title><link>https://daily.terryso.dev/2026-11-28-baseus-black-friday-deals.html</link><guid>https://daily.terryso.dev/2026-11-28-baseus-black-friday-deals.html</guid><pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate><description>
-[满 $129 减 $30](https://www.baseus.com/pages/black-friday-deals-2026?utm_source=fb&amp;utm_medium=cpc&amp;utm_campaign=ava&amp;utm_id=metaads&amp;utm_term=ava&amp;fbclid=fbclid)是 Baseus 黑五的最高一档满减，优惠到 12 月 6 日截止。下单还自动参加抽奖，奖品是价值 $329 的惊喜盒。
 </description></item>
 </channel>
 </rss>
