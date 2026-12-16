@@ -2,6 +2,10 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>Search Console API 新增生成式 AI 数据和平台属性</title><link>https://daily.terryso.dev/2026-12-16-search-console-api-generative-ai.html</link><guid>https://daily.terryso.dev/2026-12-16-search-console-api-generative-ai.html</guid><pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate><description>
+12 月 9 日，Google 把[生成式 AI 表现数据接进了 Search Console API](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms)：Search Analytics API 新增可选参数 `scope=generativeAi`，返回 AI Overviews、AI Mode 和 Discover 生成式 AI 功能带来的点击、展现和 CTR，口径与 Search Console 里的生成式 AI 报告一致。支持 Web 文本、Web 多模态和 Discover 三种搜索类型，历史数据可回溯到 2026 年 5 月 18 日；不含查询词维度和平均排名，维度与过滤器与界面报告相同。已有集成不受影响，不加参数时行为不变。
+
+同一批更新里，平台属性（platform properties）也进了 API：Instagram、TikTok、X、YouTube 内容在 Google 搜索里的表现可以用 Sites API 和 Search Analytic</description></item>
 <item><title>Claude Code 2.1.347 有五处破坏性变更</title><link>https://daily.terryso.dev/2026-12-16-claude-code-2-1-347-breaking-changes.html</link><guid>https://daily.terryso.dev/2026-12-16-claude-code-2-1-347-breaking-changes.html</guid><pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate><description>
 Anthropic 12 月 14 日发布 Claude Code [2.1.347](https://aftergradient.com/news/2026/12/claude-code-2-1-346-to-2-1-347-release-notes)，共 109 项变更，其中五处在官方 changelog 里明确标为 breaking。
 
@@ -186,9 +190,6 @@ UGREEN 黑五闪购里，[Nexode Pro 160W 充电器](https://www.gizmochina.com/
 </description></item>
 <item><title>比特币有望终结七周连跌</title><link>https://daily.terryso.dev/2026-11-28-bitcoin-seven-week-losing-streak.html</link><guid>https://daily.terryso.dev/2026-11-28-bitcoin-seven-week-losing-streak.html</guid><pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate><description>
 [比特币](https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound)报 61,501.93 美元，自午夜 UTC 起涨 1.8%，随美股一同走高。但 11 月仍跌约 20%，为 6 月以来最大月度跌幅。
-</description></item>
-<item><title>Gemini 4 Carbon 12 月 1 日起翻倍</title><link>https://daily.terryso.dev/2026-11-28-gemini-4-carbon-price-doubles.html</link><guid>https://daily.terryso.dev/2026-11-28-gemini-4-carbon-price-doubles.html</guid><pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate><description>
-[Gemini 4 Carbon 的介绍价](https://yonkersdailynews.com/stories/gemini-4-carbon-vs-gemini-4-hydrogen-vs-gemini-4-neon-pricing-api-deadlines-and-access-tiers,2277381)只到 11 月 30 日，12 月 1 日起每百万 token 从 $2/$10 涨到 $4/$20。届时定价 $3/$15 的 Gemini 4 Neon 反而比 Carbon 便宜 25%，是重活的平替。
 </description></item>
 </channel>
 </rss>
