@@ -2,6 +2,9 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>Lovable 生成贵媒体前先问价</title><link>https://daily.terryso.dev/2026-12-17-lovable-media-cost-approval.html</link><guid>https://daily.terryso.dev/2026-12-17-lovable-media-cost-approval.html</guid><pubDate>Thu, 17 Dec 2026 08:00:00 +0800</pubDate><description>
+Lovable 12 月 15 日更新后，生成图片、视频或音频预计用掉至少 5 个 build credits、或成本难以估算时，会[先报出要生成的内容和预估额度](https://docs.lovable.dev/changelog#dec-15-2026)，等用户确认后再动手。预估超过当前余额时，它还会建议一个装得进余额的版本，比如更短的片段。对视频和音频，这个确认取代了账号权限设置里 Media generation 那几行开关。
+</description></item>
 <item><title>Search Console API 新增生成式 AI 数据和平台属性</title><link>https://daily.terryso.dev/2026-12-16-search-console-api-generative-ai.html</link><guid>https://daily.terryso.dev/2026-12-16-search-console-api-generative-ai.html</guid><pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate><description>
 12 月 9 日，Google 把[生成式 AI 表现数据接进了 Search Console API](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms)：Search Analytics API 新增可选参数 `scope=generativeAi`，返回 AI Overviews、AI Mode 和 Discover 生成式 AI 功能带来的点击、展现和 CTR，口径与 Search Console 里的生成式 AI 报告一致。支持 Web 文本、Web 多模态和 Discover 三种搜索类型，历史数据可回溯到 2026 年 5 月 18 日；不含查询词维度和平均排名，维度与过滤器与界面报告相同。已有集成不受影响，不加参数时行为不变。
 
@@ -187,9 +190,6 @@ UGREEN 黑五闪购里，[Nexode Pro 160W 充电器](https://www.gizmochina.com/
 </description></item>
 <item><title>比特币再度跌破 6 万美元</title><link>https://daily.terryso.dev/2026-11-28-bitcoin-below-60000-again.html</link><guid>https://daily.terryso.dev/2026-11-28-bitcoin-below-60000-again.html</guid><pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate><description>
 [比特币](https://www.urdupoint.com/en/middle-east/bitcoin-falls-below-60000-again-2299861.html)周五在美股开盘后掉头向下，盘中最低约 58,760 美元。同一天标普 500 上涨 1.6%，它却没跟上这波反弹。
-</description></item>
-<item><title>比特币有望终结七周连跌</title><link>https://daily.terryso.dev/2026-11-28-bitcoin-seven-week-losing-streak.html</link><guid>https://daily.terryso.dev/2026-11-28-bitcoin-seven-week-losing-streak.html</guid><pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate><description>
-[比特币](https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound)报 61,501.93 美元，自午夜 UTC 起涨 1.8%，随美股一同走高。但 11 月仍跌约 20%，为 6 月以来最大月度跌幅。
 </description></item>
 </channel>
 </rss>
