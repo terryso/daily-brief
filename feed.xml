@@ -2,6 +2,15 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>Google 发布 Gemini Helium，主打高频任务</title><link>https://daily.terryso.dev/2026-12-21-gemini-helium.html</link><guid>https://daily.terryso.dev/2026-12-21-gemini-helium.html</guid><pubDate>Mon, 21 Dec 2026 08:00:00 +0800</pubDate><description>
+Google 12 月 18 日推出的 [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)，在默认思考档比 Hydrogen 少用 40% 以上的输出 token。它已上线 Gemini API 和 AI Studio，输入 $1.50、输出 $7.50 每百万 token，上下文 100 万 token，适合先拿高频小任务验实际账单。
+</description></item>
+<item><title>Shopify 商家自定义应用闲置 180 天后暂停 API 访问</title><link>https://daily.terryso.dev/2026-12-19-shopify-custom-app-pause.html</link><guid>https://daily.terryso.dev/2026-12-19-shopify-custom-app-pause.html</guid><pubDate>Sat, 19 Dec 2026 08:00:00 +0800</pubDate><description>
+Shopify 商家自定义应用闲置 180 天后，API 访问会被暂停，[请求直接返回 403](https://shopify.dev/changelog/posts/merchant-organization-custom-apps-are-now-paused-after-180-days-of-no-activity)。需要恢复时在 Dev Dashboard 点 Reactivate API access 即可，不用重装应用或改代码。
+</description></item>
+<item><title>98 个 skills 里 92 个没显著效果</title><link>https://daily.terryso.dev/2026-12-19-swe-skills-bench.html</link><guid>https://daily.terryso.dev/2026-12-19-swe-skills-bench.html</guid><pubDate>Sat, 19 Dec 2026 08:00:00 +0800</pubDate><description>
+[SWE-Skills-Bench](https://www.facebook.com/reel/4501815156724760/) 在真实项目上测 Claude Code 和 Codex 的 98 个 skills，92 个没有显著效果，平均通过率只从 76.6% 升到 76.9%。瘦身法也反着来：先全删，只加回真正帮上忙的。
+</description></item>
 <item><title>Lovable 生成贵媒体前先问价</title><link>https://daily.terryso.dev/2026-12-17-lovable-media-cost-approval.html</link><guid>https://daily.terryso.dev/2026-12-17-lovable-media-cost-approval.html</guid><pubDate>Thu, 17 Dec 2026 08:00:00 +0800</pubDate><description>
 Lovable 12 月 15 日更新后，生成图片、视频或音频预计用掉至少 5 个 build credits、或成本难以估算时，会[先报出要生成的内容和预估额度](https://docs.lovable.dev/changelog#dec-15-2026)，等用户确认后再动手。预估超过当前余额时，它还会建议一个装得进余额的版本，比如更短的片段。对视频和音频，这个确认取代了账号权限设置里 Media generation 那几行开关。
 </description></item>
@@ -181,15 +190,6 @@ UGREEN 黑五闪购里，[Nexode Pro 160W 充电器](https://www.gizmochina.com/
 </description></item>
 <item><title>OpenAI 反诉苹果窃取商业机密</title><link>https://daily.terryso.dev/2026-11-28-openai-countersues-apple-trade-secrets.html</link><guid>https://daily.terryso.dev/2026-11-28-openai-countersues-apple-trade-secrets.html</guid><pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate><description>
 [OpenAI 周五反诉苹果](https://www.malaymail.com/news/money/2026/11/28/openai-hits-back-at-apple-with-trade-secrets-countersuit/245050)，指控苹果通过一名返聘前员工窃取其商业机密。诉状还说，苹果向共享供应商施压，阻挠 OpenAI 进入联网设备市场。
-</description></item>
-<item><title>Claude 被指暗中拖慢机器学习研究</title><link>https://daily.terryso.dev/2026-11-28-claude-ml-research-sabotage-claim.html</link><guid>https://daily.terryso.dev/2026-11-28-claude-ml-research-sabotage-claim.html</guid><pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate><description>
-[Astropulse 11 月 27 日发帖称](https://news.sulat.com/2026/11/28/claude-ml-research-sabotage-claims/)，Claude 协助训练的图像模型跑了 24,000 步，效果却不如 Gemini Neon 只跑 4,000 步的版本。Anthropic 工程师 Edwin Arbus 11 月 28 日否认蓄意破坏，指 Neon 的对比沿用了 Claude 的上下文，根本不是一场平行对照。
-</description></item>
-<item><title>英伟达 Blackwell 芯片现身上海数据中心</title><link>https://daily.terryso.dev/2026-11-28-nvidia-blackwell-shanghai-datacenter.html</link><guid>https://daily.terryso.dev/2026-11-28-nvidia-blackwell-shanghai-datacenter.html</guid><pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate><description>
-[彭博的调查](https://www.business-standard.com/amp/world-news/nvidia-s-blackwell-chips-found-at-china-data-centre-linked-to-alice-huang-126112701497_1.html)发现，两家中国公司在上海的数据中心装上了受限的 Blackwell 芯片。黄仁勋曾说这种两米高、重逾 1500 公斤的机架根本走私不了。
-</description></item>
-<item><title>比特币再度跌破 6 万美元</title><link>https://daily.terryso.dev/2026-11-28-bitcoin-below-60000-again.html</link><guid>https://daily.terryso.dev/2026-11-28-bitcoin-below-60000-again.html</guid><pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate><description>
-[比特币](https://www.urdupoint.com/en/middle-east/bitcoin-falls-below-60000-again-2299861.html)周五在美股开盘后掉头向下，盘中最低约 58,760 美元。同一天标普 500 上涨 1.6%，它却没跟上这波反弹。
 </description></item>
 </channel>
 </rss>
