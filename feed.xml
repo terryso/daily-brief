@@ -2,6 +2,9 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>Agent 一次做完项目最容易后悔</title><link>https://daily.terryso.dev/2026-12-22-agent-spec-first.html</link><guid>https://daily.terryso.dev/2026-12-22-agent-spec-first.html</guid><pubDate>Tue, 22 Dec 2026 08:00:00 +0800</pubDate><description>
+[數位時代整理的 Thariq Shihipar 五步法](https://www.facebook.com/bnextmedia/posts/pfbid02U4FnkQS215ZPhMAHwq2gmRFFQufQ2cv1hT39Q2ikqdqAjENNyot3KiQQawgerQZ5l)先让模型访谈你写成 SPEC.md，再用可交互的 HTML 原型确认手感。两处都由你点头后，Agent 才分块实现。
+</description></item>
 <item><title>Shopify 复制主题模板时会保留翻译</title><link>https://daily.terryso.dev/2026-12-21-shopify-theme-template-translations.html</link><guid>https://daily.terryso.dev/2026-12-21-shopify-theme-template-translations.html</guid><pubDate>Mon, 21 Dec 2026 08:00:00 +0800</pubDate><description>
 12 月 17 日起，在主题编辑器里基于现有模板新建时，[Shopify 会把源模板的翻译一并复制](https://changelog.shopify.com/posts/keep-translations-when-duplicating-a-theme-template)到新模板。这只覆盖编辑器里建的模板，通过 Shopify CLI 或 GitHub 推送的新模板不在范围内。
 </description></item>
@@ -187,9 +190,6 @@ Audible 的帮助文档在 4 月 7 日到 7 月 24 日之间[悄悄删掉了下�
 </description></item>
 <item><title>MSCI 11 月 30 日将 Strategy 移出指数</title><link>https://daily.terryso.dev/2026-11-28-msci-removes-strategy-from-index-nov-30.html</link><guid>https://daily.terryso.dev/2026-11-28-msci-removes-strategy-from-index-nov-30.html</guid><pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate><description>
 [现货 ETF](https://coinlab.info/en/) 11 月 27 日流出 3.89 亿美元，是连续第八个流出日。比特币没能站回 6 万美元，周日收盘将决定这是不是连续第八周下跌。
-</description></item>
-<item><title>UGREEN 黑五闪购 11 月 29 日结束</title><link>https://daily.terryso.dev/2026-11-28-ugreen-black-friday-flash-sale-ends-nov-29.html</link><guid>https://daily.terryso.dev/2026-11-28-ugreen-black-friday-flash-sale-ends-nov-29.html</guid><pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate><description>
-UGREEN 黑五闪购里，[Nexode Pro 160W 充电器](https://www.gizmochina.com/2026/11/27/ugreen-black-friday-2026-deals/)现价 $56.99。网络星期一清仓 11 月 30 日至 12 月 2 日接上。
 </description></item>
 </channel>
 </rss>
