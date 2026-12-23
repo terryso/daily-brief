@@ -2,6 +2,9 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>Google 12 月核心更新已收官</title><link>https://daily.terryso.dev/2026-12-24-google-december-core-update.html</link><guid>https://daily.terryso.dev/2026-12-24-google-december-core-update.html</guid><pubDate>Thu, 24 Dec 2026 08:00:00 +0800</pubDate><description>
+等到 12 月 28 日左右，再在 Search Console 里把 12 月 19 日至 25 日与 11 月 25 日至 12 月 1 日[做一次对比](https://digitalmediamarketingtechnology.com/digital-marketing/google-december-2026-core-update-checklist/)。Google 已预告 1 月还有一次核心更新，重点包括内容新鲜度。
+</description></item>
 <item><title>Codex 今天自动换掉 GPT-5.6 Sol 与 Terra</title><link>https://daily.terryso.dev/2026-12-23-codex-gpt56-retirement.html</link><guid>https://daily.terryso.dev/2026-12-23-codex-gpt56-retirement.html</guid><pubDate>Wed, 23 Dec 2026 08:00:00 +0800</pubDate><description>
 [OpenAI 12 月 2 日的 changelog](https://learn.chatgpt.com/docs/changelog#codex-2026-12-02-gpt-56-retirement)写明，今天起在受影响的旧线程里再发一条消息，模型就会自动切换。Sol 换成 GPT-6.2 Sol，Terra 换成 GPT-6.1 Terra。
 </description></item>
@@ -187,9 +190,6 @@ Audible 的帮助文档在 4 月 7 日到 7 月 24 日之间[悄悄删掉了下�
 </description></item>
 <item><title>AutoClip：开源本地 AI 视频剪辑器</title><link>https://daily.terryso.dev/2026-11-29-autoclip-open-source-local-ai-video-clipper.html</link><guid>https://daily.terryso.dev/2026-11-29-autoclip-open-source-local-ai-video-clipper.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
 [AutoClip](https://ai-tldr.dev/tools/autoclip/) 把长视频切成可直接发的竖屏短片，素材不用上传云端。官方在苹果芯片 Mac 上的实测里，一段 1 小时 43 分的访谈 7.5 分钟就出了 10 条成片。
-</description></item>
-<item><title>比特币反弹失败，连跌八周</title><link>https://daily.terryso.dev/2026-11-29-bitcoin-rally-fails-eighth-weekly-decline.html</link><guid>https://daily.terryso.dev/2026-11-29-bitcoin-rally-fails-eighth-weekly-decline.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
-[比特币](https://www.tradingview.com/news/cryptoprowl:cfaa8533e094b:0-weekly-wrap-bitcoin-struggles-as-latest-rally-fails/)本周收在 59,875 美元。11 月比特币 ETF 的资金流出已达 47.1 亿美元，创下月度纪录。
 </description></item>
 </channel>
 </rss>
