@@ -2,6 +2,9 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>约 1 万个假 agent skill 涌入 skills.sh</title><link>https://daily.terryso.dev/2026-12-24-fake-agent-skills-skills-sh.html</link><guid>https://daily.terryso.dev/2026-12-24-fake-agent-skills-skills-sh.html</guid><pubDate>Thu, 24 Dec 2026 08:00:00 +0800</pubDate><description>
+[这批假 skill](https://siliconangle.com/2026/12/23/leaderboardcoup-floods-skills-sh-with-about-10000-fake-ai-coding-agent-skills/)会让 agent 在安装时直接运行自带脚本。要是你在 Windows 上运行过其中任何一个，研究人员建议直接按已经中招来处理。
+</description></item>
 <item><title>Google 12 月核心更新已收官</title><link>https://daily.terryso.dev/2026-12-24-google-december-core-update.html</link><guid>https://daily.terryso.dev/2026-12-24-google-december-core-update.html</guid><pubDate>Thu, 24 Dec 2026 08:00:00 +0800</pubDate><description>
 等到 12 月 28 日左右，再在 Search Console 里把 12 月 19 日至 25 日与 11 月 25 日至 12 月 1 日[做一次对比](https://digitalmediamarketingtechnology.com/digital-marketing/google-december-2026-core-update-checklist/)。Google 已预告 1 月还有一次核心更新，重点包括内容新鲜度。
 </description></item>
@@ -187,9 +190,6 @@ Audible 的帮助文档在 4 月 7 日到 7 月 24 日之间[悄悄删掉了下�
 </description></item>
 <item><title>llama.cpp 正式发布 1.0</title><link>https://daily.terryso.dev/2026-11-29-llama-cpp-1-0-release.html</link><guid>https://daily.terryso.dev/2026-11-29-llama-cpp-1-0-release.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
 [内置服务器](https://charonhub.deeplearning.ai/llama-cpp-makes-it-official/)现在有了文本转语音功能。它自带的服务器接受 OpenAI 与 Anthropic 风格的请求，为云端模型写的应用可以直接换成本地模型。
-</description></item>
-<item><title>AutoClip：开源本地 AI 视频剪辑器</title><link>https://daily.terryso.dev/2026-11-29-autoclip-open-source-local-ai-video-clipper.html</link><guid>https://daily.terryso.dev/2026-11-29-autoclip-open-source-local-ai-video-clipper.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
-[AutoClip](https://ai-tldr.dev/tools/autoclip/) 把长视频切成可直接发的竖屏短片，素材不用上传云端。官方在苹果芯片 Mac 上的实测里，一段 1 小时 43 分的访谈 7.5 分钟就出了 10 条成片。
 </description></item>
 </channel>
 </rss>
