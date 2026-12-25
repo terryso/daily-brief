@@ -2,6 +2,9 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>多个 Agent 并行，先分文件所有权</title><link>https://daily.terryso.dev/2026-12-25-parallel-agents-file-ownership.html</link><guid>https://daily.terryso.dev/2026-12-25-parallel-agents-file-ownership.html</guid><pubDate>Fri, 25 Dec 2026 08:00:00 +0800</pubDate><description>
+Threads 上约 1.1K 粉丝的 @chouhsinyo 在 12 月 23 日贴出的[「1 协调 + 2 分区 + 1 只读验收」手册](https://www.threads.com/@chouhsinyo/post/DhSkArklW4X)，把并行拆成一个协调者、两个分区执行者和一个只读验收者。每个任务单写清允许改的路径和验证命令，写代码的和审代码的从一开始就不重叠。
+</description></item>
 <item><title>约 1 万个假 agent skill 涌入 skills.sh</title><link>https://daily.terryso.dev/2026-12-24-fake-agent-skills-skills-sh.html</link><guid>https://daily.terryso.dev/2026-12-24-fake-agent-skills-skills-sh.html</guid><pubDate>Thu, 24 Dec 2026 08:00:00 +0800</pubDate><description>
 [这批假 skill](https://siliconangle.com/2026/12/23/leaderboardcoup-floods-skills-sh-with-about-10000-fake-ai-coding-agent-skills/)会让 agent 在安装时直接运行自带脚本。要是你在 Windows 上运行过其中任何一个，研究人员建议直接按已经中招来处理。
 </description></item>
@@ -187,9 +190,6 @@ Audible 的帮助文档在 4 月 7 日到 7 月 24 日之间[悄悄删掉了下�
 </description></item>
 <item><title>Liquid AI 发布 d1.3-ultra 决策模型</title><link>https://daily.terryso.dev/2026-11-29-liquid-ai-d1-3-ultra-decision-model.html</link><guid>https://daily.terryso.dev/2026-11-29-liquid-ai-d1-3-ultra-decision-model.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
 [Liquid AI 的 d1.3-ultra](https://news.sulat.com/2026/11/28/liquid-ai-decision-model-ultra/)在 Artificial Analysis 的决策指数上拿到 76.4 分，在 27 个决策模型中排第一。它不生成文字，只给每个选项一个概率，让高置信的直接走流程、低置信的转给人工。
-</description></item>
-<item><title>llama.cpp 正式发布 1.0</title><link>https://daily.terryso.dev/2026-11-29-llama-cpp-1-0-release.html</link><guid>https://daily.terryso.dev/2026-11-29-llama-cpp-1-0-release.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
-[内置服务器](https://charonhub.deeplearning.ai/llama-cpp-makes-it-official/)现在有了文本转语音功能。它自带的服务器接受 OpenAI 与 Anthropic 风格的请求，为云端模型写的应用可以直接换成本地模型。
 </description></item>
 </channel>
 </rss>
