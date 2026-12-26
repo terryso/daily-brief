@@ -2,6 +2,9 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>蚂蚁开源 Ling-Harness，专跑长时编程任务</title><link>https://daily.terryso.dev/2026-12-26-ling-harness-long-coding-tasks.html</link><guid>https://daily.terryso.dev/2026-12-26-ling-harness-long-coding-tasks.html</guid><pubDate>Sat, 26 Dec 2026 08:00:00 +0800</pubDate><description>
+inclusionAI 在 12 月 24 日[发布了 Ling-Harness v1.0.0](https://poixeai.github.io/blog/posts/zh/ling-harness-lingcode/)，把长任务需要的纪律写进 harness 的确定性逻辑，不靠提示词让模型自觉。它没有内置权限系统，会按启动用户的权限运行，试用也要先放进容器或沙箱。
+</description></item>
 <item><title>多个 Agent 并行，先分文件所有权</title><link>https://daily.terryso.dev/2026-12-25-parallel-agents-file-ownership.html</link><guid>https://daily.terryso.dev/2026-12-25-parallel-agents-file-ownership.html</guid><pubDate>Fri, 25 Dec 2026 08:00:00 +0800</pubDate><description>
 Threads 上约 1.1K 粉丝的 @chouhsinyo 在 12 月 23 日贴出的[「1 协调 + 2 分区 + 1 只读验收」手册](https://www.threads.com/@chouhsinyo/post/DhSkArklW4X)，把并行拆成一个协调者、两个分区执行者和一个只读验收者。每个任务单写清允许改的路径和验证命令，写代码的和审代码的从一开始就不重叠。
 </description></item>
@@ -187,9 +190,6 @@ Google 只保留了 [Gmail 之间的别名和 Workspace 代发](https://techspot
 </description></item>
 <item><title>Audible 悄悄撤掉已购有声书下载</title><link>https://daily.terryso.dev/2026-11-29-audible-removes-audiobook-downloads.html</link><guid>https://daily.terryso.dev/2026-11-29-audible-removes-audiobook-downloads.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
 Audible 的帮助文档在 4 月 7 日到 7 月 24 日之间[悄悄删掉了下载步骤](https://dev.to/frankchu/108-days-no-announcement-audible-killed-downloads-2l5o)，全程没有任何公告。它首页仍说用积分买的书永远归你，条款里写的却是一份可撤销的非独占许可。
-</description></item>
-<item><title>Liquid AI 发布 d1.3-ultra 决策模型</title><link>https://daily.terryso.dev/2026-11-29-liquid-ai-d1-3-ultra-decision-model.html</link><guid>https://daily.terryso.dev/2026-11-29-liquid-ai-d1-3-ultra-decision-model.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
-[Liquid AI 的 d1.3-ultra](https://news.sulat.com/2026/11/28/liquid-ai-decision-model-ultra/)在 Artificial Analysis 的决策指数上拿到 76.4 分，在 27 个决策模型中排第一。它不生成文字，只给每个选项一个概率，让高置信的直接走流程、低置信的转给人工。
 </description></item>
 </channel>
 </rss>
