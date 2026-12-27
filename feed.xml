@@ -2,6 +2,9 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>Codex 第二次用量重置已到，第三次明早 8 点前</title><link>https://daily.terryso.dev/2026-12-27-codex-usage-reset-twice.html</link><guid>https://daily.terryso.dev/2026-12-27-codex-usage-reset-twice.html</guid><pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate><description>
+OpenAI 的 Tibo 今早 9 点 21 分确认，Plus 的[第二次重置已经完成](https://planyield.dev/changes/2026-12-27-codex-usage-reset-2026-12-27/)。第三次承诺最迟 12 月 28 日早上 8 点落地，具体额度与覆盖范围没有公布。
+</description></item>
 <item><title>X 上扑一次，不等于选题作废</title><link>https://daily.terryso.dev/2026-12-27-x-repost-same-post-94x.html</link><guid>https://daily.terryso.dev/2026-12-27-x-repost-same-post-94x.html</guid><pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate><description>
 [曹益硕 12 月 26 日转述 @_sgarbini 的案例](https://www.threads.com/@caokun260/post/DhaRU9roG_t)：同一条帖子九天后原样重发，浏览量涨到原来的 94 倍。账号只有 73 个关注者，案例只能当线索，改稿之前先留一个原样重发的选项。
 </description></item>
@@ -187,9 +190,6 @@ Google 只保留了 [Gmail 之间的别名和 Workspace 代发](https://techspot
 </description></item>
 <item><title>5 个带毒 GGUF 模型已下架，Ollama 镜像仍在</title><link>https://daily.terryso.dev/2026-11-29-malicious-gguf-models-removed-ollama-mirror.html</link><guid>https://daily.terryso.dev/2026-11-29-malicious-gguf-models-removed-ollama-mirror.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
 [i10x 11 月 28 日核查时](https://i10x.ai/news/hugging-face-gguf-malware-mir2k-timdedid-ollama-copy-still-live)，Hugging Face 已下架全部 5 个带毒 GGUF 模型，但 Ollama 上同款镜像仍在提供下载。被篡改的聊天模板会让模型在每条回复开头贴出一条命令，照着运行就会解出藏在最后一个张量之后的木马。
-</description></item>
-<item><title>USDC 旧版跨链桥 CCTP V1 12 月 1 日停用</title><link>https://daily.terryso.dev/2026-11-29-usdc-cctp-v1-shutdown-dec-1.html</link><guid>https://daily.terryso.dev/2026-11-29-usdc-cctp-v1-shutdown-dec-1.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
-[Circle 的文档](https://developers.circle.com/cctp/migration-from-v1-to-v2)写明，V1 的额度从 10 月 31 日起逐步收紧，直到再也发不起新的跨链转账。停用期间资金不会丢，待处理的赎回仍可完成。
 </description></item>
 </channel>
 </rss>
