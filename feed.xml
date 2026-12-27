@@ -2,6 +2,9 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>X 上扑一次，不等于选题作废</title><link>https://daily.terryso.dev/2026-12-27-x-repost-same-post-94x.html</link><guid>https://daily.terryso.dev/2026-12-27-x-repost-same-post-94x.html</guid><pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate><description>
+[曹益硕 12 月 26 日转述 @_sgarbini 的案例](https://www.threads.com/@caokun260/post/DhaRU9roG_t)：同一条帖子九天后原样重发，浏览量涨到原来的 94 倍。账号只有 73 个关注者，案例只能当线索，改稿之前先留一个原样重发的选项。
+</description></item>
 <item><title>蚂蚁开源 Ling-Harness，专跑长时编程任务</title><link>https://daily.terryso.dev/2026-12-26-ling-harness-long-coding-tasks.html</link><guid>https://daily.terryso.dev/2026-12-26-ling-harness-long-coding-tasks.html</guid><pubDate>Sat, 26 Dec 2026 08:00:00 +0800</pubDate><description>
 inclusionAI 在 12 月 24 日[发布了 Ling-Harness v1.0.0](https://poixeai.github.io/blog/posts/zh/ling-harness-lingcode/)，把长任务需要的纪律写进 harness 的确定性逻辑，不靠提示词让模型自觉。它没有内置权限系统，会按启动用户的权限运行，试用也要先放进容器或沙箱。
 </description></item>
@@ -187,9 +190,6 @@ Google 只保留了 [Gmail 之间的别名和 Workspace 代发](https://techspot
 </description></item>
 <item><title>USDC 旧版跨链桥 CCTP V1 12 月 1 日停用</title><link>https://daily.terryso.dev/2026-11-29-usdc-cctp-v1-shutdown-dec-1.html</link><guid>https://daily.terryso.dev/2026-11-29-usdc-cctp-v1-shutdown-dec-1.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
 [Circle 的文档](https://developers.circle.com/cctp/migration-from-v1-to-v2)写明，V1 的额度从 10 月 31 日起逐步收紧，直到再也发不起新的跨链转账。停用期间资金不会丢，待处理的赎回仍可完成。
-</description></item>
-<item><title>Audible 悄悄撤掉已购有声书下载</title><link>https://daily.terryso.dev/2026-11-29-audible-removes-audiobook-downloads.html</link><guid>https://daily.terryso.dev/2026-11-29-audible-removes-audiobook-downloads.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
-Audible 的帮助文档在 4 月 7 日到 7 月 24 日之间[悄悄删掉了下载步骤](https://dev.to/frankchu/108-days-no-announcement-audible-killed-downloads-2l5o)，全程没有任何公告。它首页仍说用积分买的书永远归你，条款里写的却是一份可撤销的非独占许可。
 </description></item>
 </channel>
 </rss>
