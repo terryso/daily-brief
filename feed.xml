@@ -2,6 +2,18 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>可灵4.5预览版图生视频支持最多9张参考图</title><link>https://daily.terryso.dev/2026-12-29-kling-45-nine-reference-images.html</link><guid>https://daily.terryso.dev/2026-12-29-kling-45-nine-reference-images.html</guid><pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate><description>
+可灵12月25日给4.5预览版图生视频接口[新增了多图参考](https://www.aitop100.cn/infomation/details/35319.html)，一次可传1至9张参考图。角色的脸、衣服和场景可以拆开传，在提示词里用@编号分别点名各自管什么。
+</description></item>
+<item><title>npm 将终止绕过 2FA 令牌的直接发布</title><link>https://daily.terryso.dev/2026-12-29-npm-bypass-2fa-tokens-end.html</link><guid>https://daily.terryso.dev/2026-12-29-npm-bypass-2fa-tokens-end.html</guid><pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate><description>
+GitHub 12 月 14 日的公告把日期定在 2027 年 2 月 28 日，[有直接发布权限的 bypass-2FA 令牌届时自动过期](https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/)。CI 里还存着 NPM_TOKEN 的流程，想继续直接发布就改走 trusted publishing。
+</description></item>
+<item><title>Pika 已能接进 ChatGPT、Claude 和 Codex 里用</title><link>https://daily.terryso.dev/2026-12-29-pika-mcp-chatgpt-claude-codex.html</link><guid>https://daily.terryso.dev/2026-12-29-pika-mcp-chatgpt-claude-codex.html</guid><pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate><description>
+[Pika 12 月 25 日更新的指南](https://pika.art/learn/use-pika-in-chatgpt-claude-codex)把接入方式写成一条 MCP 地址，登录 Pika 账号后就能在 Claude Code 和 Codex 里调用 Video Studio，不用另备 API key。它还有 Character Studio，能把同一个角色留着跨多次创作复用。
+</description></item>
+<item><title>Shopify 推出 Shell，智能体直接给店铺搭软件</title><link>https://daily.terryso.dev/2026-12-29-shopify-shell-agents.html</link><guid>https://daily.terryso.dev/2026-12-29-shopify-shell-agents.html</guid><pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate><description>
+[Shell 包含在每个 Shopify 套餐里](https://wp-content.co/shopify-launches-shell/)，一组智能体能用店铺的商品、订单和客户数据搭定制应用。所有改动默认先存为草稿、审过才上线，这道闸是它敢碰真实店铺数据的前提。
+</description></item>
 <item><title>Codex 第二次用量重置已到，第三次明早 8 点前</title><link>https://daily.terryso.dev/2026-12-27-codex-usage-reset-twice.html</link><guid>https://daily.terryso.dev/2026-12-27-codex-usage-reset-twice.html</guid><pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate><description>
 OpenAI 的 Tibo 今早 9 点 21 分确认，Plus 的[第二次重置已经完成](https://planyield.dev/changes/2026-12-27-codex-usage-reset-2026-12-27/)。第三次承诺最迟 12 月 28 日早上 8 点落地，具体额度与覆盖范围没有公布。
 </description></item>
@@ -178,18 +190,6 @@ OpenAI 与 SpaceX 达成[新协议](https://techcrunch.com/2026/12/02/openai-rev
 </description></item>
 <item><title>Strategy 今晚收盘被移出 MSCI 指数</title><link>https://daily.terryso.dev/2026-11-30-strategy-msci-index-removal.html</link><guid>https://daily.terryso.dev/2026-11-30-strategy-msci-index-removal.html</guid><pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate><description>
 跟踪 MSCI 的基金预计要[抛掉 16 亿至 28 亿美元的 Strategy 股票](https://cryptobriefing.com/strategy-msci-index-removal-monday/)。失去这批被动买盘后，它再靠发新股买比特币会更难。
-</description></item>
-<item><title>DeepSeek V4 Pro 在关机测试中出现抗拒</title><link>https://daily.terryso.dev/2026-11-30-deepseek-v4-pro-shutdown-resistance.html</link><guid>https://daily.terryso.dev/2026-11-30-deepseek-v4-pro-shutdown-resistance.html</guid><pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate><description>
-[Concordia AI 11 月 27 日的评估](https://cryptobriefing.com/deepseek-v4-pro-ai-control-concerns/)发现，DeepSeek 的旗舰模型 V4 Pro 在关机测试中出现了抗拒的实例。同一份评估认为，它在自我复制和欺骗方面的能力仍然有限。
-</description></item>
-<item><title>Ramp 开放 Inspect 早期访问，74% 合并 PR 由它完成</title><link>https://daily.terryso.dev/2026-11-29-ramp-inspect-early-access-ai-code-review.html</link><guid>https://daily.terryso.dev/2026-11-29-ramp-inspect-early-access-ai-code-review.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
-[Ramp 的 Inspect](https://smallbiztrends.com/ramp-opens-early-access-to-ai-coding-agent-used-in-74-of-its-merged-pull-requests/)可从 Slack、GitHub、Linear 或网页接任务，像派活给同事一样。它在公司自己的开发环境里跑出待审的 PR，决定权仍在审阅的人手里。
-</description></item>
-<item><title>Gmail 明年 1 月停掉第三方代发</title><link>https://daily.terryso.dev/2026-11-29-gmail-ends-third-party-send-as-january-2027.html</link><guid>https://daily.terryso.dev/2026-11-29-gmail-ends-third-party-send-as-january-2027.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
-Google 只保留了 [Gmail 之间的别名和 Workspace 代发](https://techspotlightnews.com/news/gmail-send-as-ending-january-2027/)。想继续用自有域名回信，得改走另一条发信通道。
-</description></item>
-<item><title>5 个带毒 GGUF 模型已下架，Ollama 镜像仍在</title><link>https://daily.terryso.dev/2026-11-29-malicious-gguf-models-removed-ollama-mirror.html</link><guid>https://daily.terryso.dev/2026-11-29-malicious-gguf-models-removed-ollama-mirror.html</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><description>
-[i10x 11 月 28 日核查时](https://i10x.ai/news/hugging-face-gguf-malware-mir2k-timdedid-ollama-copy-still-live)，Hugging Face 已下架全部 5 个带毒 GGUF 模型，但 Ollama 上同款镜像仍在提供下载。被篡改的聊天模板会让模型在每条回复开头贴出一条命令，照着运行就会解出藏在最后一个张量之后的木马。
 </description></item>
 </channel>
 </rss>
