@@ -2,6 +2,42 @@
 <rss version="2.0">
 <channel>
 <title>每日速览</title><link>https://daily.terryso.dev</link><description>每天瞄一眼的中文科技简报：AI 工具、美股市场与加密市场的新闻摘要、关键数据与编辑点评。</description><language>zh-CN</language>
+<item><title>Seedance 3.0 计划用对话逐处改视频</title><link>https://daily.terryso.dev/2027-01-01-seedance-3-conversational-editing.html</link><guid>https://daily.terryso.dev/2027-01-01-seedance-3-conversational-editing.html</guid><pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate><description>
+据晚点 LatePost，字节计划在 2027 年春节前后推出 [Seedance 3.0](https://technode.com/2026/12/31/bytedance-reportedly-plans-conversational-video-editing-for-seedance-3-0/)，把生成和编辑放进同一个模型。成片之后不用整条重来，可以继续发指令，逐个改画面里的元素。
+</description></item>
+<item><title>中国2027年起取消22类电池产品出口退税</title><link>https://daily.terryso.dev/2026-12-31-china-battery-export-rebate-ends.html</link><guid>https://daily.terryso.dev/2026-12-31-china-battery-export-rebate-ends.html</guid><pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate><description>
+[12月29日更新的指南](https://aoyamadk.com/en/guide/china-export-tax-rebate-2027/)说，清单没有直接写充电宝，建议编码却落在锂离子电池项下。退税按报关单上的出口日期算，下单和付款日期都不算。
+
+| 指标 | 数值 |
+|---|---|
+| 退税率 | 6% → 0 |
+| 取消日期 | 2027年1月1日 |
+</description></item>
+<item><title>Gemini API 文档 MCP 与 Agent Skills 接入指南</title><link>https://daily.terryso.dev/2026-12-30-gemini-docs-mcp.html</link><guid>https://daily.terryso.dev/2026-12-30-gemini-docs-mcp.html</guid><pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate><description>
+[12 月 29 日的接入指南](https://flaviocopes.com/gemini-docs-mcp-skills/)提醒，Gemini API Docs MCP 的地址是根路径 `https://gemini-api-docs-mcp.dev`，多加 `/mcp` 会直接报错。指南引用的 Google 评测里，MCP 与官方 Agent Skills 一起用时通过率达到 96.3%。
+</description></item>
+<item><title>X 引用权重从 5 升到 7</title><link>https://daily.terryso.dev/2026-12-30-x-quote-weight-7.html</link><guid>https://daily.terryso.dev/2026-12-30-x-quote-weight-7.html</guid><pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate><description>
+X 在 12 月 15 日把[引用权重从 5 升到了 7](https://typehuntly.com/blog/x-algorithm-updates)。带具体判断或数字、值得别人加一句转发的帖子，现在比只求回复的帖子更占便宜。
+
+| 指标 | 数值 |
+|---|---|
+| 回复权重 | 5 |
+| 「不感兴趣」权重 | -61.8 |
+</description></item>
+<item><title>Notion 新免费工作区终身上限 5,000 个 block</title><link>https://daily.terryso.dev/2026-12-30-notion-free-block-limit.html</link><guid>https://daily.terryso.dev/2026-12-30-notion-free-block-limit.html</guid><pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate><description>
+[11 月 23 日后新建的单人免费工作区](https://hamete.org/notion-block-limit/)终身只能创建 5,000 个 block，更早的单人工作区目前暂无上限。通过 API 或 MCP 写进去的内容也计数，删掉不会把额度还回来。
+
+| 指标 | 数值 |
+|---|---|
+| 两人以上免费工作区 | 1,000 个 block |
+| 触顶宽限期 | 3 天 |
+</description></item>
+<item><title>快手达人虚假卖点细则2027年1月11日生效</title><link>https://daily.terryso.dev/2026-12-30-kuaishou-false-selling-points.html</link><guid>https://daily.terryso.dev/2026-12-30-kuaishou-false-selling-points.html</guid><pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate><description>
+[快手电商12月28日公示的达人虚假卖点细则](https://edu.kwaixiaodian.com/rule/web/detail?id=WJCSGqeL5c)管的是达人通过平台功能填写的商品卖点，包括主播卖点和直播公告牌。销量、好评率这类具体数字，只有与真实数据的误差在10%以内（含）才豁免。
+</description></item>
+<item><title>T3 Code 七天期限只为改一处 Claude 提及</title><link>https://daily.terryso.dev/2026-12-30-t3-code-app-store-review.html</link><guid>https://daily.terryso.dev/2026-12-30-t3-code-app-store-review.html</guid><pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate><description>
+[Apple 五天多后才复看 Theo Browne 团队的修改](https://blockblah.com/en/article/t3-code-claude-app-store-theo-review-deadline)，商标问题已经清掉。更新随即被两个新问题卡住，而宽限期今天到期。
+</description></item>
 <item><title>可灵4.5预览版图生视频支持最多9张参考图</title><link>https://daily.terryso.dev/2026-12-29-kling-45-nine-reference-images.html</link><guid>https://daily.terryso.dev/2026-12-29-kling-45-nine-reference-images.html</guid><pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate><description>
 可灵12月25日给4.5预览版图生视频接口[新增了多图参考](https://www.aitop100.cn/infomation/details/35319.html)，一次可传1至9张参考图。角色的脸、衣服和场景可以拆开传，在提示词里用@编号分别点名各自管什么。
 </description></item>
@@ -169,27 +205,6 @@ OpenAI 与 SpaceX 达成[新协议](https://techcrunch.com/2026/12/02/openai-rev
 </description></item>
 <item><title>英伟达发布 Nemotron 4，宣称 token 吞吐快 5 倍</title><link>https://daily.terryso.dev/2026-12-01-nvidia-nemotron-4.html</link><guid>https://daily.terryso.dev/2026-12-01-nvidia-nemotron-4.html</guid><pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate><description>
 [英伟达](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries)今天在 GTC 华盛顿大会上发布了 Nemotron 4 开放模型家族，首款 Nemotron 4 Super 预计 2027 年初上线。它为长时间运行的编程与企业知识工作智能体而生，宣称 token 吞吐最高快 5 倍。
-</description></item>
-<item><title>Shopify 股价在创纪录黑五后下跌</title><link>https://daily.terryso.dev/2026-12-01-shopify-stock-black-friday-record-drop.html</link><guid>https://daily.terryso.dev/2026-12-01-shopify-stock-black-friday-record-drop.html</guid><pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate><description>
-黑五当天，[Shopify 商家](http://www.fool.com/investing/2026/11/30/why-shopify-stock-is-down-today/)卖了创纪录的 76 亿美元。投资者却对增速放缓感到失望。
-</description></item>
-<item><title>Anthropic 推迟下一代模型，呼吁立法给前沿 AI 限速</title><link>https://daily.terryso.dev/2026-12-01-anthropic-delays-next-model.html</link><guid>https://daily.terryso.dev/2026-12-01-anthropic-delays-next-model.html</guid><pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate><description>
-预训练原定 11 月开始，现在至少要等到明年 1 月，[Anthropic](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/) 说要先加固模型权重安全与对齐。Amodei 在同一篇长文里提议立法设一道 60 至 90 天的等待期，在此期间新模型不得用于提升下一代模型。
-</description></item>
-<item><title>1 欧元邮箱卖不出去</title><link>https://daily.terryso.dev/2026-11-30-one-euro-email-inbox.html</link><guid>https://daily.terryso.dev/2026-11-30-one-euro-email-inbox.html</guid><pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate><description>
-[Magic Pages 的 €1 邮箱](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)已经跑通了，能收能发。可 NIS2 把邮箱算作公共电子通信服务，卖出一个就要在他有客户的 25 个国家各注册一次。
-</description></item>
-<item><title>英伟达暂停向东南亚发运服务器</title><link>https://daily.terryso.dev/2026-11-30-nvidia-pauses-southeast-asia-shipments.html</link><guid>https://daily.terryso.dev/2026-11-30-nvidia-pauses-southeast-asia-shipments.html</guid><pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate><description>
-[英伟达](https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0)已要求戴尔、超微等制造伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚发运 AI 服务器，期限未定。靠远程租用，马来西亚等地的数据中心曾供应中国约 24% 的 AI 算力。
-</description></item>
-<item><title>近 20 亿条登录记录外泄，连双重验证也未必挡得住</title><link>https://daily.terryso.dev/2026-11-30-two-billion-login-records-leak.html</link><guid>https://daily.terryso.dev/2026-11-30-two-billion-login-records-leak.html</guid><pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate><description>
-这批记录是[盗号木马](https://wccftech.com/massive-password-leak-exposes-nearly-2-billion-login-records-including-amazon-google-netflix-and-paypal-credentials-even-2fa-may-not-be-enough/amp/)从受害设备上偷走后汇总成的。已经登录的会话也得一并撤销。
-</description></item>
-<item><title>OpenAI 与思科开源 Shirudo，不重启挡住 Linux 漏洞</title><link>https://daily.terryso.dev/2026-11-30-openai-cisco-shirudo.html</link><guid>https://daily.terryso.dev/2026-11-30-openai-cisco-shirudo.html</guid><pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate><description>
-[OpenAI 与思科 11 月 23 日开源了 Shirudo](https://lifehacker.dev/wire/openai-cisco-shirudo/)，让 AI 智能体把漏洞缓解写成可部署的防护代码。 但它仍是预发布版本，生产部署要打过补丁的 bpf-next 内核加 TPM 2.0。
-</description></item>
-<item><title>Strategy 今晚收盘被移出 MSCI 指数</title><link>https://daily.terryso.dev/2026-11-30-strategy-msci-index-removal.html</link><guid>https://daily.terryso.dev/2026-11-30-strategy-msci-index-removal.html</guid><pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate><description>
-跟踪 MSCI 的基金预计要[抛掉 16 亿至 28 亿美元的 Strategy 股票](https://cryptobriefing.com/strategy-msci-index-removal-monday/)。失去这批被动买盘后，它再靠发新股买比特币会更难。
 </description></item>
 </channel>
 </rss>
